@@ -1,7 +1,7 @@
 import './VenueMap.css'
 
 export function VenueMapLink({ mapUrl, children, pendingText }) {
-  if (!mapUrl || mapUrl === 'PENDING_GOOGLE_MAPS_URL') {
+  if (!mapUrl) {
     return (
       <div className="venue-map-link-pending">
         <button className="venue-map-link" type="button" disabled>{children}</button>

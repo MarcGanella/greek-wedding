@@ -1,11 +1,13 @@
 import './BeachCard.css'
 
-export default function BeachCard({ id, beach, image, labels }) {
+export default function BeachCard({ id, beach, image, labels, mapUrl }) {
   return (
     <article className="beach-card" aria-labelledby={`beach-${id}-title`}>
       {image && <img className="beach-card__image" src={image} alt={beach.imageAlt} loading="lazy" />}
       <div className="beach-card__body">
-        <h3 id={`beach-${id}-title`}>{beach.name}</h3>
+        <h3 id={`beach-${id}-title`}>
+          {mapUrl ? <a href={mapUrl} target="_blank" rel="noopener noreferrer">{beach.name}</a> : beach.name}
+        </h3>
         {beach.alternativeName && <p className="beach-card__alternative">{beach.alternativeName}</p>}
         <p>{beach.description}</p>
         <ul className="beach-card__highlights">

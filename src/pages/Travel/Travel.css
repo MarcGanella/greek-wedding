@@ -63,6 +63,7 @@
 }
 
 .travel-card {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -97,11 +98,29 @@
   margin-block: 1rem 0.75rem;
 }
 
-.travel-card h3 a {
+.travel-card-button {
   display: inline-block;
-  padding-block: 0.25rem;
+  padding: 0.25rem 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+  text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.25rem;
+  cursor: pointer;
+}
+
+.travel-card-button::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.travel-card-button:focus-visible::after {
+  outline: 2px solid var(--color-blue);
+  outline-offset: 3px;
 }
 
 .travel-metrics {
@@ -131,6 +150,11 @@
 
 .travel-option {
   margin-top: 1rem;
+}
+
+.travel-options,
+.travel-option {
+  /* Clear the 3.5rem mobile navbar with space above the destination. */
   scroll-margin-top: 4.5rem;
 }
 

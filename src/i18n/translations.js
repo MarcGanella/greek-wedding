@@ -248,6 +248,8 @@ export const translations = {
         noReservation: "No cal reservar plaça."
       },
       bus: {
+        possibleTitle: "Possible autobús del casament",
+        possibleDescription: "Estem valorant posar un autobús per als convidats. Us informarem més endavant.",
         title: "Autobús del casament",
         description: "Posarem un autobús privat per portar els convidats des del centre d’Egio fins a Liopetro i tornar després de la festa.",
         recommended: "L’autobús és l’opció recomanada per gaudir del sopar i de la festa sense haver de preocupar-vos per conduir.",
@@ -890,6 +892,8 @@ export const translations = {
         noReservation: "No es necesario reservar plaza."
       },
       bus: {
+        possibleTitle: "Posible autobús de la boda",
+        possibleDescription: "Estamos valorando poner un autobús para los invitados. Os informaremos más adelante.",
         title: "Autobús de la boda",
         description: "Pondremos un autobús privado para trasladar a los invitados desde el centro de Egio hasta Liopetro y regresar después de la fiesta.",
         recommended: "El autobús es la opción recomendada para disfrutar de la cena y la fiesta sin preocuparos por conducir.",
@@ -1532,6 +1536,8 @@ export const translations = {
         noReservation: "Δεν χρειάζεται κράτηση θέσης."
       },
       bus: {
+        possibleTitle: "Πιθανή μεταφορά με λεωφορείο για τον γάμο",
+        possibleDescription: "Σκεφτόμαστε να βάλουμε λεωφορείο για τους καλεσμένους. Θα σας ενημερώσουμε αργότερα.",
         title: "Λεωφορείο του γάμου",
         description: "Θα διαθέσουμε ιδιωτικό λεωφορείο για τη μεταφορά των καλεσμένων από το κέντρο του Αιγίου στο Λιόπετρο και την επιστροφή μετά τη γιορτή.",
         recommended: "Σας προτείνουμε το λεωφορείο για να απολαύσετε το δείπνο και τη γιορτή χωρίς να ανησυχείτε για την οδήγηση.",

@@ -45,12 +45,26 @@ function TransportIcons({ optionId }) {
   )
 }
 
+function scrollToOption(optionId) {
+  const section = document.getElementById(`travel-${optionId}`)
+  if (!section) return
+
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  section.focus({ preventScroll: true })
+  // Include the shared heading when navigating to the first option.
+  const scrollTarget = optionId === 'economy' ? section.parentElement : section
+  scrollTarget.scrollIntoView({
+    behavior: prefersReducedMotion ? 'instant' : 'smooth',
+    block: 'start',
+  })
+}
+
 function TravelOptionCard({ option, text }) {
   return (
     <article className={`travel-card${option.id === 'recommended' ? ' travel-card--recommended' : ''}`}>
       <span className="travel-badge">{option.badge}</span>
       <TransportIcons optionId={option.id} />
-      <h3><a href={`#travel-${option.id}`}>{option.title}</a></h3>
+      <h3><button className="travel-card-button" type="button" onClick={() => scrollToOption(option.id)}>{option.title}</button></h3>
       <p>{option.description}</p>
       <dl className="travel-metrics">
         <div><dt>{text.comfort}</dt><dd>{option.comfort}</dd></div>
@@ -85,7 +99,7 @@ export default function Travel() {
       <section className="travel-options" aria-labelledby="travel-options-title">
         <h2 id="travel-options-title">{text.detailsTitle}</h2>
         {text.options.map(option => (
-          <article className="travel-option" id={`travel-${option.id}`} key={option.id} aria-labelledby={`travel-${option.id}-title`}>
+          <article className="travel-option" id={`travel-${option.id}`} key={option.id} tabIndex={-1} aria-labelledby={`travel-${option.id}-title`}>
             <div className="travel-option-heading">
               <span className="travel-badge">{option.badge}</span>
               <TransportIcons optionId={option.id} />

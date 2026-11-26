@@ -5,6 +5,19 @@ import aigioImage2 from '../../assets/images/places/Egio/Egio_2.jpeg'
 import { translations } from '../../i18n/translations.js'
 import './LocalPlaces.css'
 
+const PLACE_MAP_URLS = {
+  temeni: 'https://maps.app.goo.gl/XmYs76CMVBeBpbeM9',
+  valimitika: 'https://maps.app.goo.gl/ywJQtr5miXBw4XrE7',
+  digeliotika: 'https://maps.app.goo.gl/8iJDdipZmx3VMqSV6',
+  alikes: 'https://maps.app.goo.gl/p8EquYMfD47LRHhS7',
+  akolis: 'https://maps.app.goo.gl/dN4ZykuWGH8Moh4Z7',
+  selianitika: 'https://maps.app.goo.gl/XbTCposAjjPvSUnN6',
+  aigioUpperTown: 'https://maps.app.goo.gl/myumMjohwKmbWqRn9',
+  aigioSeafront: 'https://maps.app.goo.gl/dAvVE76VJYWBho2b7',
+}
+
+const beachMapIds = { aliki: 'alikes', akoli: 'akolis' }
+
 // Editorial order, not a ranking.
 const beachIds = ['temeni', 'valimitika', 'digeliotika', 'aliki', 'akoli', 'selianitika']
 const beachImages = import.meta.glob('../../assets/images/places/beaches/*.jpg', {
@@ -41,6 +54,7 @@ export default function LocalPlaces() {
               key={id}
               id={id}
               beach={beaches[id]}
+              mapUrl={PLACE_MAP_URLS[beachMapIds[id] || id]}
               image={beachImages[`../../assets/images/places/beaches/${id}.jpg`]}
               labels={beaches.labels}
             />
@@ -60,7 +74,11 @@ export default function LocalPlaces() {
         <div className="aigio-areas">
           {['upperTown', 'seafront'].map(area => (
             <section key={area} aria-labelledby={`aigio-${area}-title`}>
-              <h3 id={`aigio-${area}-title`}>{aigio[area].title}</h3>
+              <h3 id={`aigio-${area}-title`}>
+                <a href={area === 'upperTown' ? PLACE_MAP_URLS.aigioUpperTown : PLACE_MAP_URLS.aigioSeafront} target="_blank" rel="noopener noreferrer">
+                  {aigio[area].title}
+                </a>
+              </h3>
               <p>{aigio[area].description}</p>
               <ul className="aigio-highlights">
                 {aigio[area].highlights.map(highlight => <li key={highlight}>{highlight}</li>)}
