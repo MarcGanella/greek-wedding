@@ -44,18 +44,13 @@
 }
 
 .greece-map__figure {
-  --map-route-color: var(--color-blue);
   margin: 1rem 0 0;
-}
-
-.greece-map__figure--adventure {
-  --map-route-color: var(--color-olive);
 }
 
 .greece-map__drawing {
   display: block;
   width: 100%;
-  max-width: 26rem;
+  max-width: 28rem;
   height: auto;
   margin-inline: auto;
 }
@@ -63,37 +58,57 @@
 .greece-map__land {
   fill: var(--color-ivory);
   stroke: var(--color-gold-soft);
-  stroke-width: 1;
+  stroke-width: 1.2;
   stroke-linejoin: round;
 }
 
-.greece-map__connections {
+.greece-map__route {
   fill: none;
-  stroke: var(--map-route-color);
-  stroke-width: 2;
-  stroke-linecap: round;
-}
-
-.greece-map__flight {
-  stroke-dasharray: 4 5;
-}
-
-.greece-map__main-road {
+  stroke: currentColor;
   stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
-.greece-map__nearby {
-  stroke: var(--color-olive);
-  stroke-width: 1.5;
+.greece-map__route--plane,
+.greece-map__transport--plane,
+.greece-map__legend-item--plane,
+.greece-map__arrow--plane {
+  color: var(--color-blue-dark);
 }
 
-.greece-map__symbols {
-  color: var(--map-route-color);
+.greece-map__route--plane {
+  stroke-width: 2;
+  stroke-dasharray: 5 6;
 }
 
-.greece-map__symbols svg {
-  width: 24px;
-  height: 24px;
+.greece-map__route--bus,
+.greece-map__transport--bus,
+.greece-map__legend-item--bus,
+.greece-map__arrow--bus {
+  color: var(--color-blue);
+}
+
+.greece-map__route--car,
+.greece-map__transport--car,
+.greece-map__legend-item--car,
+.greece-map__arrow--car {
+  color: var(--color-olive-dark);
+}
+
+.greece-map__route--ferry,
+.greece-map__transport--ferry,
+.greece-map__legend-item--ferry,
+.greece-map__arrow--ferry {
+  color: var(--color-gold);
+}
+
+.greece-map__arrow { fill: currentColor; }
+
+.greece-map__transport circle {
+  fill: var(--color-paper);
+  stroke: currentColor;
+  stroke-width: 1;
 }
 
 .greece-map__points {
@@ -102,14 +117,23 @@
   stroke-width: 2;
 }
 
+.greece-map__origin {
+  fill: var(--color-paper);
+  stroke: var(--color-gold-soft);
+  stroke-width: 1;
+}
+
 .greece-map__destination-ring {
   fill: var(--color-paper);
   stroke: var(--color-gold);
+  stroke-width: 3;
 }
+
+.greece-map__destination { fill: var(--color-blue-dark); }
 
 .greece-map__labels {
   fill: var(--color-blue-dark);
-  font-size: 16px;
+  font-size: 18px;
   paint-order: stroke;
   stroke: var(--color-paper);
   stroke-width: 4px;
@@ -117,12 +141,34 @@
 }
 
 .greece-map__destination-label {
+  font-size: 21px;
   font-weight: 700;
 }
 
-.greece-map__time {
-  font-size: 14px;
+.greece-map__time { font-size: 17px; }
+
+.greece-map__legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem 1rem;
+  margin: 0;
+  padding: 0.75rem 0.25rem;
+  list-style: none;
+  border-top: 1px solid var(--color-gold-soft);
+  font-size: 0.8125rem;
 }
+
+.greece-map__legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+.greece-map__legend-item > span:last-child { color: var(--color-text); }
+.greece-map__legend-item svg { width: 1.125rem; height: 1.125rem; }
+.greece-map__legend-line { width: 1rem; border-top: 2px solid currentColor; }
+.greece-map__legend-item--plane .greece-map__legend-line { border-top-style: dashed; }
 
 .greece-map__caption {
   max-width: 38rem;

@@ -392,6 +392,7 @@ export const translations = {
       map: {
         title: 'Ruta fins a Egio',
         chooseRoute: 'Mostra una ruta',
+        legend: { plane: 'Vol', bus: 'Autobús', car: 'Cotxe', ferry: 'Ferri' },
         economy: 'Econòmica',
         recommended: 'Recomanada',
         adventure: 'Aventurera',
@@ -414,8 +415,8 @@ export const translations = {
         schematic: 'Esquema orientatiu, no a escala. Els temps corresponen als trajectes en cotxe.',
         descriptions: {
           economy: 'Barcelona → Atenes en avió; Atenes → Egio en bus. Patras és a prop d’Egio i les illes Jòniques queden a l’oest.',
-          recommended: 'Barcelona → Atenes en avió; Atenes → Egio en cotxe, unes 2 hores. Patras → Egio, uns 30 minuts en cotxe.',
-          adventure: 'Barcelona → Roma → illes Jòniques en avió; connexió marítima cap a Patras segons l’illa; cotxe a Egio i a Atenes, i avió de tornada a Barcelona.'
+          recommended: 'Barcelona → Atenes en avió; Atenes → Egio en cotxe, unes 2 hores.',
+          adventure: 'Barcelona → Roma → illes Jòniques en avió; connexió marítima cap a Patras segons l’illa; Patras → Egio en cotxe, uns 30 minuts.'
         }
       },
       title: 'Viatge a Grècia',
@@ -1036,6 +1037,7 @@ export const translations = {
       map: {
         title: 'Ruta hasta Egio',
         chooseRoute: 'Mostrar una ruta',
+        legend: { plane: 'Vuelo', bus: 'Autobús', car: 'Coche', ferry: 'Ferry' },
         economy: 'Económica',
         recommended: 'Recomendada',
         adventure: 'Aventurera',
@@ -1058,8 +1060,8 @@ export const translations = {
         schematic: 'Esquema orientativo, no a escala. Los tiempos corresponden a los trayectos en coche.',
         descriptions: {
           economy: 'Barcelona → Atenas en avión; Atenas → Egio en bus. Patras está cerca de Egio y las islas Jónicas quedan al oeste.',
-          recommended: 'Barcelona → Atenas en avión; Atenas → Egio en coche, unas 2 horas. Patras → Egio, unos 30 minutos en coche.',
-          adventure: 'Barcelona → Roma → islas Jónicas en avión; conexión marítima hacia Patras según la isla; coche a Egio y Atenas, y avión de vuelta a Barcelona.'
+          recommended: 'Barcelona → Atenas en avión; Atenas → Egio en coche, unas 2 horas.',
+          adventure: 'Barcelona → Roma → islas Jónicas en avión; conexión marítima hacia Patras según la isla; Patras → Egio en coche, unos 30 minutos.'
         }
       },
       title: 'Viaje a Grecia',
@@ -1680,6 +1682,7 @@ export const translations = {
       map: {
         title: 'Διαδρομή προς το Αίγιο',
         chooseRoute: 'Επιλογή διαδρομής',
+        legend: { plane: 'Πτήση', bus: 'Λεωφορείο', car: 'Αυτοκίνητο', ferry: 'Πλοίο' },
         economy: 'Οικονομική',
         recommended: 'Προτεινόμενη',
         adventure: 'Περιπέτεια',
@@ -1702,8 +1705,8 @@ export const translations = {
         schematic: 'Ενδεικτικό σχήμα, χωρίς κλίμακα. Οι χρόνοι αφορούν διαδρομές με αυτοκίνητο.',
         descriptions: {
           economy: 'Βαρκελώνη → Αθήνα με αεροπλάνο, Αθήνα → Αίγιο με λεωφορείο. Η Πάτρα είναι κοντά στο Αίγιο και τα Ιόνια νησιά βρίσκονται δυτικά.',
-          recommended: 'Βαρκελώνη → Αθήνα με αεροπλάνο, Αθήνα → Αίγιο με αυτοκίνητο, περίπου 2 ώρες. Πάτρα → Αίγιο, περίπου 30 λεπτά με αυτοκίνητο.',
-          adventure: 'Βαρκελώνη → Ρώμη → Ιόνια νησιά με αεροπλάνο, θαλάσσια σύνδεση προς Πάτρα ανάλογα με το νησί, αυτοκίνητο προς Αίγιο και Αθήνα, και πτήση επιστροφής στη Βαρκελώνη.'
+          recommended: 'Βαρκελώνη → Αθήνα με αεροπλάνο, Αθήνα → Αίγιο με αυτοκίνητο, περίπου 2 ώρες.',
+          adventure: 'Βαρκελώνη → Ρώμη → Ιόνια νησιά με αεροπλάνο, θαλάσσια σύνδεση προς Πάτρα ανάλογα με το νησί, Πάτρα → Αίγιο με αυτοκίνητο, περίπου 30 λεπτά.'
         }
       },
       title: 'Ταξίδι στην Ελλάδα',
