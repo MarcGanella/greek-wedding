@@ -8,25 +8,16 @@ const languages = [
   { code: "el", label: "ΕΛ", name: "Ελληνικά" },
 ];
 
-export default function Header({ currentLanguage, setCurrentLanguage }) {
+export default function Header({ currentLanguage, setCurrentLanguage, compactBrand = false }) {
   const text = translations[currentLanguage];
 
   return (
     <header className="header" lang={currentLanguage}>
       <div className="header__inner">
-        <div className="header__ornament" aria-hidden="true">
-          <span className="header__leaves" />
-        </div>
         <p className="header__names">
-          <NavLink to="/" end>
-            Eleanna &amp; Marc
+          <NavLink to="/" end aria-label={text.home.hero.names}>
+            {compactBrand ? "E & M" : text.home.hero.names}
           </NavLink>
-        </p>
-        <p className="header__date">
-          <time dateTime="2027-08-28">28 · 08 · 2027</time>
-        </p>
-        <p className="header__location" aria-live="polite" aria-atomic="true">
-          {text.location}
         </p>
         <div
           className="header__languages"

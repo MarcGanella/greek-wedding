@@ -1,6 +1,19 @@
 export const translations = {
   ca: {
     home: {
+      hero: {
+        announcement: "Ens casem",
+        names: "Eleanna & Marc",
+        date: "28 · 08 · 2027",
+        longDate: "28 d’agost de 2027"
+      },
+      travelTitle: "Tres maneres d’arribar a Egio",
+      discoverTitle: "Descobreix la zona",
+      actions: {
+        program: "Veure programa",
+        travel: "Veure opcions de viatge",
+        localPlaces: "Veure llocs de la zona"
+      },
       couplePhotoAlt: "Eleanna i Marc",
       welcome: {
         title: "Benvinguts al nostre casament a Grècia",
@@ -25,6 +38,18 @@ export const translations = {
         localPlaces: {
           title: "Llocs de la zona",
           description: "Platges i llocs que ens agraden a prop d’Egio."
+        }
+      },
+      invitation: {
+        "scroll": "Descobreix el nostre dia",
+        "title": "Un dia amb vosaltres.",
+        "destination": "A Grècia.",
+        "message": "Ens fa molta il·lusió compartir aquest dia amb vosaltres.",
+        "links": {
+          "venue": "El lloc",
+          "program": "Programa",
+          "travel": "Com arribar",
+          "localPlaces": "Descobrir Egio"
         }
       },
       finalMessage: "Ens veiem a Grècia."
@@ -216,7 +241,7 @@ export const translations = {
     venue: {
       title: "Lloc i com arribar-hi",
       subtitle: "Liopetro · Φωνησκαριά",
-      intro: "La celebració tindrà lloc a Liopetro, als afores d’Egio. Des del centre d’Egio s’hi arriba fàcilment en cotxe o amb l’autobús que posarem a disposició dels convidats.",
+      intro: "La celebració tindrà lloc a Liopetro, als afores d’Egio.",
       location: {
         name: "Liopetro",
         address: "Φωνησκαριά 251 00, Grècia",
@@ -646,6 +671,19 @@ export const translations = {
   },
   es: {
     home: {
+      hero: {
+        announcement: "Nos casamos",
+        names: "Eleanna & Marc",
+        date: "28 · 08 · 2027",
+        longDate: "28 de agosto de 2027"
+      },
+      travelTitle: "Tres maneras de llegar a Egio",
+      discoverTitle: "Descubre la zona",
+      actions: {
+        program: "Ver programa",
+        travel: "Ver opciones de viaje",
+        localPlaces: "Ver sitios de la zona"
+      },
       couplePhotoAlt: "Eleanna y Marc",
       welcome: {
         title: "Bienvenidos a nuestra boda en Grecia",
@@ -670,6 +708,18 @@ export const translations = {
         localPlaces: {
           title: "Sitios de la zona",
           description: "Playas y lugares que nos gustan cerca de Egio."
+        }
+      },
+      invitation: {
+        "scroll": "Descubre nuestro día",
+        "title": "Un día con vosotros.",
+        "destination": "En Grecia.",
+        "message": "Nos hace mucha ilusión compartir este día con vosotros.",
+        "links": {
+          "venue": "El lugar",
+          "program": "Programa",
+          "travel": "Cómo llegar",
+          "localPlaces": "Descubrir Egio"
         }
       },
       finalMessage: "Nos vemos en Grecia."
@@ -861,7 +911,7 @@ export const translations = {
     venue: {
       title: "Lugar y cómo llegar",
       subtitle: "Liopetro · Φωνησκαριά",
-      intro: "La celebración tendrá lugar en Liopetro, a las afueras de Egio. Desde el centro de Egio se llega fácilmente en coche o con el autobús que pondremos a disposición de los invitados.",
+      intro: "La celebración tendrá lugar en Liopetro, a las afueras de Egio.",
       location: {
         name: "Liopetro",
         address: "Φωνησκαριά 251 00, Grecia",
@@ -1291,6 +1341,19 @@ export const translations = {
   },
   el: {
     home: {
+      hero: {
+        announcement: "Παντρευόμαστε",
+        names: "Eleanna & Marc",
+        date: "28 · 08 · 2027",
+        longDate: "28 Αυγούστου 2027"
+      },
+      travelTitle: "Τρεις τρόποι να φτάσετε στο Αίγιο",
+      discoverTitle: "Ανακαλύψτε την περιοχή",
+      actions: {
+        program: "Δείτε το πρόγραμμα",
+        travel: "Δείτε τις επιλογές ταξιδιού",
+        localPlaces: "Δείτε μέρη στην περιοχή"
+      },
       couplePhotoAlt: "Eleanna και Marc",
       welcome: {
         title: "Καλώς ήρθατε στον γάμο μας στην Ελλάδα",
@@ -1315,6 +1378,18 @@ export const translations = {
         localPlaces: {
           title: "Μέρη στην περιοχή",
           description: "Παραλίες και αγαπημένα μας μέρη κοντά στο Αίγιο."
+        }
+      },
+      invitation: {
+        "scroll": "Ανακαλύψτε τη μέρα μας",
+        "title": "Μια μέρα μαζί σας.",
+        "destination": "Στην Ελλάδα.",
+        "message": "Χαιρόμαστε πολύ που θα μοιραστούμε αυτή τη μέρα μαζί σας.",
+        "links": {
+          "venue": "Ο χώρος",
+          "program": "Πρόγραμμα",
+          "travel": "Πώς θα φτάσετε",
+          "localPlaces": "Ανακαλύψτε το Αίγιο"
         }
       },
       finalMessage: "Τα λέμε στην Ελλάδα!"
@@ -1506,7 +1581,7 @@ export const translations = {
     venue: {
       title: "Τοποθεσία και πρόσβαση",
       subtitle: "Λιόπετρο · Φωνησκαριά",
-      intro: "Η γιορτή θα γίνει στο Λιόπετρο, λίγο έξω από το Αίγιο. Από το κέντρο του Αιγίου μπορείτε να φτάσετε εύκολα με αυτοκίνητο ή με το λεωφορείο που θα διαθέσουμε για τους καλεσμένους.",
+      intro: "Η γιορτή θα γίνει στο Λιόπετρο, λίγο έξω από το Αίγιο.",
       location: {
         name: "Λιόπετρο",
         address: "Φωνησκαριά 251 00, Ελλάδα",

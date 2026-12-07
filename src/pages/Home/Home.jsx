@@ -1,56 +1,57 @@
+import { useRef } from 'react'
 import { Link, useOutletContext } from 'react-router-dom'
 import couplePhoto from '../../assets/images/portada/portada.jpeg'
+import coastPhoto from '../../assets/images/places/Egio/Egio_2.jpeg'
 import { translations } from '../../i18n/translations.js'
 import './Home.css'
 
-const quickLinks = [
-  { key: 'travel', to: '/travel' },
-  { key: 'venue', to: '/venue' },
-  { key: 'program', to: '/program' },
-  { key: 'localPlaces', to: '/local-places' },
+const destinations = [
+  ['venue', '/venue'],
+  ['program', '/program'],
+  ['travel', '/travel'],
+  ['localPlaces', '/local-places'],
 ]
 
 export default function Home() {
   const { currentLanguage } = useOutletContext()
-  const text = translations[currentLanguage].home
+  const language = translations[currentLanguage]
+  const { hero, invitation, couplePhotoAlt, finalMessage } = language.home
+  const invitationRef = useRef(null)
+  const weddingDate = <time dateTime="2027-08-28">{hero.date}</time>
 
   return (
     <main className="home-page" lang={currentLanguage}>
-      <section className="home-welcome" aria-labelledby="home-welcome-title">
-        <h1 id="home-welcome-title">{text.welcome.title}</h1>
-        <p className="home-welcome-intro">{text.welcome.intro}</p>
-        <p>{text.welcome.description}</p>
-        <p className="home-welcome-closing">{text.welcome.closing}</p>
+      <section className="home-hero" aria-labelledby="home-title">
+        <img src={couplePhoto} alt={couplePhotoAlt} width="2048" height="1152" fetchPriority="high" />
+        <div className="home-hero-copy">
+          <p className="home-announcement">{hero.announcement}</p>
+          <h1 id="home-title">{hero.names}</h1>
+          {weddingDate}
+          <button type="button" className="home-scroll" onClick={() => {
+            invitationRef.current.focus({ preventScroll: true })
+            invitationRef.current.scrollIntoView()
+          }}>
+            {invitation.scroll} <span aria-hidden="true">↓</span>
+          </button>
+        </div>
       </section>
-
-      <figure className="home-couple-photo">
-        <img
-          src={couplePhoto}
-          alt={text.couplePhotoAlt}
-          width="2048"
-          height="1152"
-          decoding="async"
-        />
-      </figure>
-
-      <section className="home-guide" aria-labelledby="home-guide-title">
-        <h2 id="home-guide-title">{text.guide.title}</h2>
-        <ul className="home-quick-links">
-          {quickLinks.map(({ key, to }) => (
-            <li key={key}>
-              <Link className="home-quick-link" to={to}>
-                <span>
-                  <span className="home-quick-link-title">{text.guide[key].title}</span>
-                  <span className="home-quick-link-description">{text.guide[key].description}</span>
-                </span>
-                <span className="home-quick-link-arrow" aria-hidden="true">→</span>
-              </Link>
-            </li>
+      <section className="home-invitation" ref={invitationRef} aria-labelledby="invitation-title" tabIndex="-1">
+        <h2 id="invitation-title">{invitation.title}<br />{invitation.destination}</h2>
+        <p>{invitation.message}</p>
+        <div className="home-details">
+          {weddingDate}
+          <em>{language.venue.location.name}</em>
+        </div>
+        <nav className="home-directory" aria-label={language.home.guide.title}>
+          {destinations.map(([key, path]) => (
+            <Link key={path} to={path}>{invitation.links[key]}<span aria-hidden="true">→</span></Link>
           ))}
-        </ul>
+        </nav>
       </section>
-
-      <p className="home-closing">{text.finalMessage}</p>
+      <div className="home-coast">
+        <img src={coastPhoto} alt={language.localPlaces.aigio.imageAlt1} width="2048" height="1152" loading="lazy" />
+        <p>{finalMessage}</p>
+      </div>
     </main>
   )
 }

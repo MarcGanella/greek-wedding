@@ -6,3 +6,100 @@
 .layout__content {
   padding-block: var(--spacing-md);
 }
+
+@font-face {
+  font-family: 'Old Standard TT';
+  src: url('../../assets/fonts/old-standard/OldStandard-Regular.woff2') format('woff2');
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Old Standard TT';
+  src: url('../../assets/fonts/old-standard/OldStandard-Italic.woff2') format('woff2');
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Home Greek';
+  src: url('../../assets/fonts/liberation/LiberationSerif-Regular.woff2') format('woff2');
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0370-03FF, U+1F00-1FFF;
+}
+
+@font-face {
+  font-family: 'Home Greek';
+  src: url('../../assets/fonts/liberation/LiberationSerif-Italic.woff2') format('woff2');
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0370-03FF, U+1F00-1FFF;
+}
+
+.layout--cinematic {
+  --twilight: #132f39;
+  --ivory: #faf0e2;
+  --gold: #e5bf86;
+  --cinematic-type: 'Home Greek', 'Old Standard TT', Georgia, serif;
+  background: var(--twilight);
+  color: var(--ivory);
+  font-family: var(--cinematic-type);
+}
+
+.layout--cinematic .layout__content { max-width: none; padding: 0; }
+
+.cinematic-masthead {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  height: 0;
+  display: flex;
+  align-items: flex-start;
+  padding-inline: clamp(.5rem, 3vw, 3rem);
+}
+
+.cinematic-masthead::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 5rem;
+  z-index: -1;
+  background: linear-gradient(to bottom, rgb(13 23 29 / 85%), rgb(13 23 29 / 52%) 60%, transparent);
+  pointer-events: none;
+}
+
+.cinematic-masthead .header,
+.cinematic-masthead .navbar { background: transparent; padding: 0; border: 0; }
+.cinematic-masthead .header { flex: 1; }
+.cinematic-masthead .header__inner { flex-wrap: nowrap; max-width: none; gap: 0; }
+.cinematic-masthead .header__names { color: inherit; font: 1.25rem var(--cinematic-type); white-space: nowrap; }
+.cinematic-masthead .header__languages button { color: inherit; padding: 0; }
+.cinematic-masthead .navbar { position: static; color: inherit; }
+.cinematic-masthead .navbar__inner { padding: 0; }
+.cinematic-masthead .navbar__toggle {
+  flex-direction: row-reverse;
+  min-height: 2.75rem;
+  padding: 0 .25rem;
+  gap: .45rem;
+}
+@media (max-width: 56.249rem) {
+  .cinematic-masthead .navbar__list--open {
+    position: absolute;
+    right: .5rem;
+    top: 2.75rem;
+    width: min(19rem, 95vw);
+    background: var(--twilight);
+    padding: .5rem 1rem;
+  }
+}
+.cinematic-masthead :is(a, button):focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; }
+.cinematic-masthead :is(.navbar__link, .navbar__toggle):hover { background: var(--twilight); color: var(--ivory); }
+
+@media (min-width: 56.25rem) {
+  .cinematic-masthead { padding-block-start: .4rem; gap: 1.5rem; }
+  .cinematic-masthead .navbar__list { column-gap: 1.3rem; padding: 0; }
+  .cinematic-masthead .navbar__link { min-height: 44px; }
+}
+
+.cinematic-masthead .navbar__link[aria-current="page"] { color: var(--ivory); text-decoration-color: var(--gold); }

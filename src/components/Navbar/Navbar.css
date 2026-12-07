@@ -2,19 +2,19 @@
   position: sticky;
   top: 0;
   z-index: 10;
-  border-bottom: 1px solid var(--color-gold-soft);
+  border-bottom: 1px solid var(--color-border);
   background-color: var(--color-paper);
   color: var(--color-blue);
 }
 
 .navbar__inner {
-  padding-inline: 1.25rem;
+  padding-inline: var(--spacing-sm);
 }
 
 .navbar__toggle {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
+  gap: var(--spacing-sm);
   width: 100%;
   min-height: 3.5rem;
   padding: 0.75rem 0;
@@ -40,7 +40,7 @@
   top: calc(50% - 1px);
   height: 2px;
   background-color: currentColor;
-  transition: transform 180ms ease, opacity 180ms ease;
+  transition: transform var(--transition-fast) ease, opacity var(--transition-fast) ease;
 }
 
 .navbar__icon::before,
@@ -84,7 +84,7 @@
 
 .navbar__list li {
   min-width: 0;
-  border-top: 1px solid var(--color-gold-soft);
+  border-top: 1px solid var(--color-border);
 }
 
 .navbar__link {
@@ -133,7 +133,7 @@
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
-    column-gap: 1.25rem;
+    column-gap: var(--spacing-md);
     max-height: none;
     overflow: visible;
     padding-block: 0.25rem;

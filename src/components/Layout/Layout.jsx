@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Outlet } from 'react-router-dom'
+import { Outlet, useMatch } from 'react-router-dom'
 import Header from '../Header/Header.jsx'
 import Navbar from '../Navbar/Navbar.jsx'
 import './Layout.css'
@@ -7,10 +7,19 @@ import './Layout.css'
 export default function Layout() {
   const [currentLanguage, setCurrentLanguage] = useState('ca')
 
-  return (
-    <div className="layout">
-      <Header currentLanguage={currentLanguage} setCurrentLanguage={setCurrentLanguage} />
+  const isHome = Boolean(useMatch('/'))
+  const isVenue = Boolean(useMatch('/venue'))
+  const cinematic = isHome || isVenue
+  const navigation = (
+    <>
+      <Header currentLanguage={currentLanguage} setCurrentLanguage={setCurrentLanguage} compactBrand={cinematic} />
       <Navbar currentLanguage={currentLanguage} />
+    </>
+  )
+
+  return (
+    <div className={cinematic ? 'layout layout--cinematic' : 'layout'}>
+      {cinematic ? <div className="cinematic-masthead">{navigation}</div> : navigation}
       <div className="layout__content container">
         <Outlet context={{ currentLanguage }} />
       </div>
