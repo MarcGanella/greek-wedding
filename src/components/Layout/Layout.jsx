@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Outlet, useMatch } from 'react-router-dom'
 import Header from '../Header/Header.jsx'
 import Navbar from '../Navbar/Navbar.jsx'
+import ScrollToTop from './ScrollToTop.jsx'
 import './Layout.css'
 
 export default function Layout() {
@@ -19,6 +20,7 @@ export default function Layout() {
 
   return (
     <div className={cinematic ? 'layout layout--cinematic' : 'layout'}>
+      <ScrollToTop />
       {cinematic ? <div className="cinematic-masthead">{navigation}</div> : navigation}
       <div className="layout__content container">
         <Outlet context={{ currentLanguage }} />
