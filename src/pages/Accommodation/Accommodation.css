@@ -1,1 +1,32 @@
-/* Reservado para los estilos específicos de Accommodation. */
+.accommodation-page {
+  max-width: 76rem;
+  margin-inline: auto;
+  padding: clamp(7rem, 12vw, 11rem) clamp(1.25rem, 5vw, 4rem) 4rem;
+  line-height: 1.4;
+}
+.accommodation-page :is(h1, h3, p, ul) { margin: 0; }
+.accommodation-page :is(h1, h3) { font-weight: 400; }
+.accommodation-header { display: grid; gap: 1rem; padding-bottom: clamp(2.5rem, 6vw, 5rem); }
+.accommodation-header h1 { font-size: clamp(2.75rem, 8vw, 6rem); font-style: italic; line-height: 1.05; }
+.accommodation-header p { max-width: 42ch; font-size: clamp(1.125rem, 2vw, 1.5rem); }
+.accommodation-featured { padding: 1.5rem 0 2rem; border-top: 1px solid var(--gold); }
+.accommodation-featured-label { color: var(--gold); font-size: .9rem; letter-spacing: .06em; text-transform: uppercase; }
+.accommodation-featured .accommodation-entry { padding: .8rem 0 0; }
+.accommodation-entry { list-style: none; padding: 1rem 0; }
+.accommodation-entry + .accommodation-entry { border-top: 1px solid rgb(229 191 134 / 28%); }
+.accommodation-entry h3 { font-size: clamp(1.3rem, 2vw, 1.75rem); line-height: 1.25; }
+.accommodation-contacts { display: flex; flex-wrap: wrap; gap: .15rem 1.4rem; margin-top: .35rem; }
+.accommodation-contacts a { display: inline-flex; align-items: center; min-height: 44px; color: var(--gold); text-underline-offset: .2em; font-size: 1rem; }
+.accommodation-contacts a span { margin-left: .35rem; }
+.accommodation-groups details { border-top: 1px solid rgb(229 191 134 / 45%); }
+.accommodation-groups details:last-child { border-bottom: 1px solid rgb(229 191 134 / 45%); }
+.accommodation-groups summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 4.5rem; padding-block: 1rem; cursor: pointer; font-size: clamp(1.25rem, 2.5vw, 2rem); list-style: none; }
+.accommodation-groups summary::-webkit-details-marker { display: none; }
+.accommodation-groups summary span { color: var(--gold); font-size: 1.5rem; }
+.accommodation-groups details[open] summary span { transform: rotate(45deg); }
+.accommodation-groups ul { padding: 0 0 1rem; }
+.accommodation-advice { padding-top: 2rem; max-width: 48ch; font-size: clamp(1.125rem, 2vw, 1.3rem); }
+.accommodation-page :is(summary, a):focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+@media (max-width: 56.249rem) {
+  .layout:has(.accommodation-page) .navbar__toggle { min-width: 44px; justify-content: center; gap: 0; font-size: 0; }
+}

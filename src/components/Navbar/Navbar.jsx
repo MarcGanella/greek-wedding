@@ -7,7 +7,7 @@ const navigationItems = [
   { to: '/venue', key: 'venue', visible: true },
   { to: '/program', key: 'program', visible: true },
   { to: '/travel', key: 'travel', visible: true },
-  { to: '/accommodation', key: 'accommodation', visible: false },
+  { to: '/accommodation', key: 'accommodation', visible: true },
   { to: '/culture-food', key: 'cultureFood', visible: false },
   { to: '/local-places', key: 'localPlaces', visible: true },
 ]

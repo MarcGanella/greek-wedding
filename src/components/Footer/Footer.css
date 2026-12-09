@@ -1,0 +1,29 @@
+.site-footer {
+  --footer-ivory: #faf0e2;
+  --footer-gold: #e5bf86;
+  flex: 0 0 auto;
+  background: #0e2730;
+  color: var(--footer-ivory);
+  font-family: 'Home Greek', 'Old Standard TT', Georgia, serif;
+  text-align: center;
+}
+.site-footer__inner {
+  max-width: 76rem;
+  margin-inline: auto;
+  padding: clamp(2rem, 5vw, 3.25rem) 1.25rem 1.5rem;
+  border-top: 1px solid rgb(229 191 134 / 45%);
+}
+.site-footer__inner > p { margin: 0; }
+.site-footer__monogram { color: var(--footer-gold); font-size: 1.5rem; letter-spacing: .12em; }
+.site-footer__inner > .site-footer__occasion {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .3rem .7rem;
+  margin-top: .75rem;
+  font-size: 1rem;
+  letter-spacing: .04em;
+}
+.site-footer__occasion > span[aria-hidden] { color: var(--footer-gold); }
+.site-footer__inner > .site-footer__message { margin-top: 1.1rem; font-size: clamp(1.125rem, 2vw, 1.35rem); font-style: italic; }
+.site-footer small { display: block; margin-top: 1.25rem; color: rgb(250 240 226 / 72%); font-size: .875rem; }

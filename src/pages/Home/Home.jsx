@@ -9,6 +9,7 @@ const destinations = [
   ['venue', '/venue'],
   ['program', '/program'],
   ['travel', '/travel'],
+  ['accommodation', '/accommodation'],
   ['localPlaces', '/local-places'],
 ]
 

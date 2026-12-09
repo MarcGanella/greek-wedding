@@ -49,6 +49,7 @@ export const translations = {
           "venue": "El lloc",
           "program": "Programa",
           "travel": "Com arribar",
+          "accommodation": "Allotjament",
           "localPlaces": "Descobrir Egio"
         }
       },
@@ -378,6 +379,20 @@ export const translations = {
         }
       }
     },
+    accommodation: {
+      title: 'On allotjar-se',
+      intro: "Hem preparat una selecció d'allotjaments a Egio i els seus voltants.",
+      advice: "Us recomanem reservar amb antelació, especialment durant el mes d'agost.",
+      featured: 'La nostra primera recomanació',
+      groups: {
+        temeni: 'Temeni (Τέμενη)',
+        valimitika: 'Valimitika (Βαλιμίτικα) i Digeliotika (Διγελιώτικα)',
+        hotels: 'Hotels a Egio (Αίγιο)',
+        apartments: 'Apartaments a Egio (Αίγιο)',
+        aliki: 'Platja d’Aliki (Αλυκή)',
+      },
+      links: { official: 'Web oficial', booking: 'Booking', vrbo: 'Vrbo', information: 'Informació', telephone: 'Telèfon', mobile: 'Mòbil' },
+    },
     nav: {
       information: 'Informació',
       mainNavigation: 'Navegació principal',
@@ -386,11 +401,15 @@ export const translations = {
       venue: 'Lloc i com arribar-hi',
       program: 'Programa',
       travel: 'Viatge a Grècia',
-      accommodation: 'Allotjaments',
+      accommodation: 'Allotjament',
       cultureFood: 'Costums i gastronomia',
       localPlaces: 'Llocs de la zona',
     },
     location: 'Egio · Grècia',
+    footer: {
+      location: 'Egio · Grècia',
+      message: 'Gràcies per formar part de la nostra història.',
+    },
     languageSelector: 'Idioma',
   },
   es: {
@@ -443,6 +462,7 @@ export const translations = {
           "venue": "El lugar",
           "program": "Programa",
           "travel": "Cómo llegar",
+          "accommodation": "Alojamiento",
           "localPlaces": "Descubrir Egio"
         }
       },
@@ -772,6 +792,20 @@ export const translations = {
         }
       }
     },
+    accommodation: {
+      title: 'Dónde alojarse',
+      intro: 'Hemos preparado una selección de alojamientos en Egio y sus alrededores.',
+      advice: 'Os recomendamos reservar con antelación, especialmente durante el mes de agosto.',
+      featured: 'Nuestra primera recomendación',
+      groups: {
+        temeni: 'Temeni (Τέμενη)',
+        valimitika: 'Valimitika (Βαλιμίτικα) y Digeliotika (Διγελιώτικα)',
+        hotels: 'Hoteles en Egio (Αίγιο)',
+        apartments: 'Apartamentos en Egio (Αίγιο)',
+        aliki: 'Playa de Aliki (Αλυκή)',
+      },
+      links: { official: 'Web oficial', booking: 'Booking', vrbo: 'Vrbo', information: 'Información', telephone: 'Teléfono', mobile: 'Móvil' },
+    },
     nav: {
       information: 'Información',
       mainNavigation: 'Navegación principal',
@@ -780,11 +814,15 @@ export const translations = {
       venue: 'Lugar y cómo llegar',
       program: 'Programa',
       travel: 'Viaje a Grecia',
-      accommodation: 'Alojamientos',
+      accommodation: 'Alojamiento',
       cultureFood: 'Costumbres y comidas',
       localPlaces: 'Sitios de la zona',
     },
     location: 'Egio · Grecia',
+    footer: {
+      location: 'Egio · Grecia',
+      message: 'Gracias por formar parte de nuestra historia.',
+    },
     languageSelector: 'Idioma',
   },
   el: {
@@ -837,6 +875,7 @@ export const translations = {
           "venue": "Ο χώρος",
           "program": "Πρόγραμμα",
           "travel": "Πώς θα φτάσετε",
+          "accommodation": "Διαμονή",
           "localPlaces": "Ανακαλύψτε το Αίγιο"
         }
       },
@@ -1166,6 +1205,20 @@ export const translations = {
         }
       }
     },
+    accommodation: {
+      title: 'Πού να μείνετε',
+      intro: 'Επιλέξαμε μερικά καταλύματα στο Αίγιο και τις γύρω περιοχές.',
+      advice: 'Σας προτείνουμε να κάνετε κράτηση νωρίς, ιδιαίτερα για τον Αύγουστο.',
+      featured: 'Η πρώτη μας πρόταση',
+      groups: {
+        temeni: 'Τέμενη',
+        valimitika: 'Βαλιμίτικα και Διγελιώτικα',
+        hotels: 'Ξενοδοχεία στο Αίγιο',
+        apartments: 'Διαμερίσματα στο Αίγιο',
+        aliki: 'Παραλία Αλυκής',
+      },
+      links: { official: 'Επίσημη ιστοσελίδα', booking: 'Booking', vrbo: 'Vrbo', information: 'Πληροφορίες', telephone: 'Τηλέφωνο', mobile: 'Κινητό' },
+    },
     nav: {
       information: 'Πληροφορίες',
       mainNavigation: 'Κύρια πλοήγηση',
@@ -1179,6 +1232,10 @@ export const translations = {
       localPlaces: 'Μέρη στην περιοχή',
     },
     location: 'Αίγιο · Ελλάδα',
+    footer: {
+      location: 'Αίγιο · Ελλάδα',
+      message: 'Σας ευχαριστούμε που είστε μέρος της ιστορίας μας.',
+    },
     languageSelector: 'Γλώσσα',
   },
 }
