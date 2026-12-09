@@ -22,17 +22,44 @@ export default function Navbar({ currentLanguage }) {
   useEffect(() => {
     if (!isOpen) return
 
+    function closeMenu() {
+      setIsOpen(false)
+    }
+
+    function handlePointerDown(event) {
+      if (!navRef.current.contains(event.target)) closeMenu()
+    }
+
     function handleEscape(event) {
       if (event.key !== 'Escape') return
 
-      setIsOpen(false)
+      closeMenu()
       if (navRef.current.contains(document.activeElement) && toggleRef.current.getClientRects().length) {
         toggleRef.current.focus()
       }
     }
 
+    function handleViewportChange(event) {
+      if (event.matches) closeMenu()
+    }
+
+    function handleCloseRequest() {
+      closeMenu()
+    }
+
+    const desktopViewport = window.matchMedia('(min-width: 56.25rem)')
+    document.addEventListener('pointerdown', handlePointerDown)
     document.addEventListener('keydown', handleEscape)
-    return () => document.removeEventListener('keydown', handleEscape)
+    window.addEventListener('close-mobile-navigation', handleCloseRequest)
+    window.addEventListener('scroll', closeMenu, { passive: true })
+    desktopViewport.addEventListener('change', handleViewportChange)
+    return () => {
+      document.removeEventListener('pointerdown', handlePointerDown)
+      document.removeEventListener('keydown', handleEscape)
+      window.removeEventListener('close-mobile-navigation', handleCloseRequest)
+      window.removeEventListener('scroll', closeMenu)
+      desktopViewport.removeEventListener('change', handleViewportChange)
+    }
   }, [isOpen])
 
   return (

@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Outlet, useMatch } from 'react-router-dom'
+import { Outlet, useLocation, useMatch } from 'react-router-dom'
 import Header from '../Header/Header.jsx'
 import Footer from '../Footer/Footer.jsx'
 import Navbar from '../Navbar/Navbar.jsx'
@@ -8,6 +8,7 @@ import './Layout.css'
 
 export default function Layout() {
   const [currentLanguage, setCurrentLanguage] = useState('ca')
+  const { pathname } = useLocation()
 
   const isHome = Boolean(useMatch('/'))
   const isVenue = Boolean(useMatch('/venue'))
@@ -19,7 +20,7 @@ export default function Layout() {
   const navigation = (
     <>
       <Header currentLanguage={currentLanguage} setCurrentLanguage={setCurrentLanguage} compactBrand={cinematic} />
-      <Navbar currentLanguage={currentLanguage} />
+      <Navbar key={`${currentLanguage}:${pathname}`} currentLanguage={currentLanguage} />
     </>
   )
 

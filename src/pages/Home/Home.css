@@ -44,6 +44,7 @@
   background: var(--gold);
 }
 .home-hero h1 {
+  color: var(--gold);
   max-width: 7ch;
   margin-inline: auto;
   font-size: clamp(4rem, 15vw, 6.8rem);
@@ -54,6 +55,20 @@
 }
 .home-page time { display: block; font-size: clamp(1.05rem, 3vw, 1.5rem); letter-spacing: .17em; }
 .home-hero time { margin-top: .75rem; }
+.home-rsvp {
+  display: block;
+  max-width: 100%;
+  min-height: 44px;
+  margin: 1.25rem auto 0;
+  padding: .6rem 1.25rem;
+  border: 1px solid var(--gold);
+  border-radius: 0;
+  background: transparent;
+  color: var(--gold);
+  font: inherit;
+  font-size: 1rem;
+  opacity: 1;
+}
 .home-scroll {
   border: 0;
   padding: 0 .4rem;
@@ -85,7 +100,7 @@
 }
 
 .home-invitation { padding: clamp(1.5rem, 4vw, 3rem) 1rem .75rem; scroll-margin-top: 3.5rem; }
-.home-invitation h2 { font-size: clamp(2.15rem, 6vw, 4rem); line-height: 1.04; letter-spacing: -.035em; }
+.home-invitation h2 { font-size: clamp(1.72rem, 4.8vw, 3.2rem); line-height: 1.04; letter-spacing: -.035em; }
 .home-invitation p { margin: .75rem auto 1rem; max-width: 46ch; font-size: clamp(1.05rem, 2.4vw, 1.35rem); text-wrap: balance; }
 .home-details time, .home-directory span { color: var(--gold); }
 .home-details em { display: block; font-size: 1.35rem; letter-spacing: .08em; }
