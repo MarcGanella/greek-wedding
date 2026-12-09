@@ -24,18 +24,17 @@ const economicRouteSteps = [
   { id: 'step11', image: null },
 ]
 
-export default function TravelRouteGuide({ text }) {
+export default function TravelRouteGuide({ text, onOpen }) {
   return (
-    <section className="travel-guide" aria-labelledby="travel-guide-title">
-      <h4 id="travel-guide-title">{text.title}</h4>
-      <p className="travel-guide-subtitle">{text.subtitle}</p>
-      <p>{text.stepCount}</p>
-      <p className="travel-guide-disclaimer">{text.disclaimer}</p>
-      <details className="travel-guide-details">
-        <summary>
-          <span className="travel-guide-open-label">{text.openGuide}</span>
-          <span className="travel-guide-close-label">{text.closeGuide}</span>
-        </summary>
+    <details className="travel-guide-details" onToggle={event => {
+      if (event.currentTarget.open) onOpen()
+    }}>
+      <summary>
+        <span className="travel-guide-open-label">{text.openGuide}</span>
+        <span className="travel-guide-close-label">{text.closeGuide}</span>
+      </summary>
+      <div className="travel-guide-content">
+        <p className="travel-guide-disclaimer">{text.disclaimer}</p>
         <ol className="travel-guide-steps" role="list">
           {economicRouteSteps.map(({ id, image, landscape }, index) => {
             const step = text.steps[id]
@@ -45,7 +44,7 @@ export default function TravelRouteGuide({ text }) {
                 <p className="travel-guide-number">
                   {text.stepLabel.replace('{number}', index + 1).replace('{total}', economicRouteSteps.length)}
                 </p>
-                <h5>{step.title}</h5>
+                <h3>{step.title}</h3>
                 {image && (
                   <img
                     src={image}
@@ -58,25 +57,11 @@ export default function TravelRouteGuide({ text }) {
                 )}
                 {step.paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
                 {step.highlight && <p className="travel-guide-highlight"><strong>{step.highlight}</strong></p>}
-                {step.busOptions && (
-                  <dl className="travel-guide-buses">
-                    {step.busOptions.map(bus => (
-                      <div key={bus.line}>
-                        <dt><strong>{bus.line}</strong></dt>
-                        <dd>
-                          <p><strong>{bus.route}</strong></p>
-                          <p>{bus.note}</p>
-                        </dd>
-                      </div>
-                    ))}
-                  </dl>
-                )}
-                {step.note && <p className="travel-guide-note">{step.note}</p>}
               </li>
             )
           })}
         </ol>
-      </details>
-    </section>
+      </div>
+    </details>
   )
 }

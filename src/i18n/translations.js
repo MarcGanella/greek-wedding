@@ -300,49 +300,130 @@ export const translations = {
       photoAlt: "Espai de celebració de Liopetro"
     },
     travel: {
-      economicGuide: {
+      "title": "Viatge a Grècia",
+      "subtitle": "Com arribar a Egio des de Barcelona",
+      "detailsLabel": "Veure com arribar",
+      "hideDetails": "Tancar les instruccions",
+      "note": "Preus i temps orientatius, sense vols. Confirmeu tarifes i connexions per a l’agost de 2027.",
+      "sourcesTitle": "Horaris i reserves",
+      "map": {
+        "title": "Ruta fins a Egio",
+        "chooseRoute": "Mostra una ruta",
+        "legend": {
+          "plane": "Vol",
+          "bus": "Autobús",
+          "car": "Cotxe",
+          "ferry": "Ferri"
+        },
+        "economy": "Econòmica",
+        "recommended": "Recomanada",
+        "adventure": "Aventurera",
+        "barcelona": "Barcelona",
+        "rome": "Roma",
+        "athens": "Atenes",
+        "athensAirport": "Aeroport d’Atenes",
+        "ktel": "KTEL d’Atenes",
+        "aigio": "Egio",
+        "patras": "Patras",
+        "ionianIslands": "Illes Jòniques",
+        "twoHours": "≈ 2 h",
+        "thirtyMinutes": "≈ 30 min",
+        "destination": "Destinació de la boda",
+        "plane": "Avió",
+        "bus": "Bus X93",
+        "regionalBus": "Bus regional",
+        "car": "Cotxe",
+        "ferry": "Ferri / connexió",
+        "schematic": "Esquema orientatiu, no a escala. Els temps corresponen als trajectes en cotxe.",
+        "descriptions": {
+          "economy": "Barcelona → Atenes en avió; Atenes → Egio en bus. Patras és a prop d’Egio i les illes Jòniques queden a l’oest.",
+          "recommended": "Barcelona → Atenes en avió; Atenes → Egio en cotxe, unes 2 hores.",
+          "adventure": "Barcelona → Roma → illes Jòniques en avió; connexió marítima cap a Patras segons l’illa; Patras → Egio en cotxe, uns 30 minuts."
+        }
+      },
+      "routeNote": "Esquema conceptual: la ruta per les illes depèn dels vols i les connexions marítimes disponibles.",
+      "options": [
+        {
+          "id": "economy",
+          "title": "Econòmica",
+          "methods": "Avió + autobusos",
+          "sequence": "Barcelona → Atenes → KTEL Kifissos → Egio",
+          "description": "Per arribar sense cotxe i estalviar.",
+          "cost": "X93 ≈ 5,50 € · bus regional ≈ 18 €",
+          "time": "KTEL → Egio ≈ 2 h + trasllat i esperes",
+          "steps": [
+            "Voleu a Atenes. A l’aeroport, compreu el bitllet i agafeu el X93 fins a KTEL de Kifissos.",
+            "A KTEL, demaneu un bitllet per a Egio / Aegion (≈ 18 €). Pregunteu per l’anada i tornada (referència ≈ 30 €).",
+            "Confirmeu l’andana, l’hora i que el bus cap a Patras para a Egio. Deixeu marge entre el vol i els autobusos."
+          ],
+          "notes": [
+            "El X95 va a Syntagma, al centre d’Atenes. Si el trieu, caldrà arribar a KTEL pel vostre compte."
+          ]
+        },
+        {
+          "id": "recommended",
+          "title": "Recomanada",
+          "methods": "Avió + cotxe de lloguer",
+          "sequence": "Barcelona → Aeroport d’Atenes → Egio",
+          "description": "La nostra elecció per moure-us amb llibertat durant l’estada.",
+          "cost": "Lloguer + peatges + combustible",
+          "time": "Aeroport → Egio ≈ 2 h",
+          "steps": [
+            "Voleu a Atenes i recolliu el cotxe a l’aeroport.",
+            "Reserveu amb mesos d’antelació. Compareu preus i reviseu la cobertura a tot risc i els quilòmetres il·limitats.",
+            "Conduïu cap a Egio per autopista. Preveieu peatges i unes 2 h, segons el trànsit."
+          ],
+          "notes": [
+            "Gasolina de referència ≈ 2 €/l; el preu pot variar. Incloeu-la en el pressupost."
+          ]
+        },
+        {
+          "id": "adventure",
+          "title": "Aventurera",
+          "methods": "Avió + ferri + cotxe",
+          "sequence": "Barcelona → Roma → Illes Jòniques → Patras → Egio",
+          "description": "Per combinar la boda amb unes vacances a les illes.",
+          "cost": "Cost variable · ferri de referència ≈ 15–20 €",
+          "time": "Patras → Egio ≈ 30 min en cotxe",
+          "steps": [
+            "Exploreu Barcelona → Roma → illes Jòniques segons els vols disponibles. Corfú, Lefkada i Cefalònia són idees; confirmeu l’aeroport d’accés i la mobilitat de cada illa.",
+            "Confirmeu port i ferri: no totes les illes connecten directament amb Patras. Per a Cefalònia, consulteu Sami–Patras. Els 15–20 € són una referència pendent de confirmar per trajecte.",
+            "A Patras, llogueu un cotxe per arribar a Egio. Consulteu si es pot retornar a l’aeroport d’Atenes i el suplement.",
+            "Tornada: Egio → Atenes → Barcelona. Podeu aprofitar per visitar Atenes abans del vol."
+          ],
+          "notes": [
+            "Coordineu vols, allotjament, ferris i cotxe abans de reservar. La ruta depèn de l’illa i de les connexions disponibles."
+          ]
+        }
+      ],
+      "economicGuide": {
         "title": "Guia pas a pas",
         "subtitle": "Aeroport d’Atenes → Egio",
         "stepCount": "11 passos · 10 fotografies",
-        "openGuide": "Veure la guia pas a pas",
+        "openGuide": "Guia amb fotografies · Aeroport → Egio",
         "closeGuide": "Tancar la guia pas a pas",
         "stepLabel": "PAS {number} DE {total}",
-        "disclaimer": "Preus, freqüències i horaris orientatius. Us recomanem comprovar la informació actualitzada abans del viatge.",
+        "disclaimer": "Fotografies del nostre trajecte. Confirmeu preus, horaris i andanes abans de viatjar.",
         "steps": {
           "step1": {
             "title": "Compra el bitllet de l’autobús",
             "paragraphs": [
-              "En sortir de l’aeroport d’Atenes, segueix les indicacions cap als autobusos. A l’exterior trobaràs les finestretes Travel Tickets.",
-              "Compra-hi el bitllet dels autobusos de l’aeroport. No cal indicar una destinació concreta: aquests autobusos tenen una tarifa única."
+              "A l’exterior de l’aeroport, seguiu els senyals de bus i compreu el bitllet a Travel Tickets."
             ],
             "alt": "Finestreta Travel Tickets de l’aeroport d’Atenes per comprar el bitllet de l’autobús",
-            "highlight": "5,50 € aprox.",
-            "note": "Preu aproximat · pot canviar."
+            "highlight": "5,50 € aprox."
           },
           "step2": {
             "title": "Busca el bus X93",
             "paragraphs": [
-              "A prop de les finestretes trobaràs la parada del X93. És l’autobús que recomanem per continuar directament cap a Egio.",
-              "El X93 no passa pel centre d’Atenes. Vols visitar primer el centre? En aquest cas, agafa el X95 cap a la plaça Syntagma."
+              "Agafeu el X93 cap a KTEL de Kifissos. El X95 va al centre: després cal un altre trasllat a KTEL."
             ],
-            "alt": "Senyal de la parada del X93 a l’aeroport d’Atenes",
-            "busOptions": [
-              {
-                "line": "X93",
-                "route": "Aeroport → KTEL de Kifissos → continuar cap a Egio",
-                "note": "Recomanat per anar directament cap a Egio; a KTEL cal canviar d’autobús."
-              },
-              {
-                "line": "X95",
-                "route": "Aeroport → plaça Syntagma → centre d’Atenes",
-                "note": "Per visitar Atenes primer. Després hauràs d’organitzar el trasllat fins a KTEL per continuar cap a Egio."
-              }
-            ]
+            "alt": "Senyal de la parada del X93 a l’aeroport d’Atenes"
           },
           "step3": {
             "title": "Baixa a l’última parada",
             "paragraphs": [
-              "Queda’t al X93 fins a l’última parada: l’estació d’autobusos KTEL de Kifissos, a Atenes. Aquí s’acaba aquest primer trajecte."
+              "Baixeu a l’última parada del X93: KTEL de Kifissos."
             ],
             "alt": "Zona coberta d’autobusos de l’estació KTEL de Kifissos, al final del trajecte del X93",
             "highlight": "Última parada · KTEL de Kifissos"
@@ -350,7 +431,7 @@ export const translations = {
           "step4": {
             "title": "Busca «Tickets Office»",
             "paragraphs": [
-              "Un cop a KTEL, busca l’edifici o la zona amb el rètol Tickets Office. Aquí compraràs el bitllet per continuar fins a Egio."
+              "Busqueu el rètol Tickets Office per arribar a les taquilles."
             ],
             "alt": "Entrada de la zona de venda de bitllets amb el rètol Tickets Office",
             "highlight": "Tickets Office"
@@ -358,41 +439,36 @@ export const translations = {
           "step5": {
             "title": "Segueix el passadís",
             "paragraphs": [
-              "Continua pel passadís llarg que porta a la zona de venda de bitllets. La fotografia t’ajudarà a orientar-te."
+              "Seguiu el passadís amb línies de colors fins a les taquilles."
             ],
             "alt": "Passadís llarg amb línies de colors a terra que porta cap a les taquilles"
           },
           "step6": {
             "title": "Entra al vestíbul",
             "paragraphs": [
-              "En arribar al vestíbul, busca la finestreta que hi ha a prop de la columna de la fotografia. Allà podràs comprar el bitllet cap a Egio."
+              "Al vestíbul, busqueu la finestreta prop de la columna de la fotografia."
             ],
             "alt": "Vestíbul de les taquilles de KTEL amb la columna com a punt de referència"
           },
           "step7": {
             "title": "Compra el bitllet per a Egio",
             "paragraphs": [
-              "Busca la finestreta amb destinacions com Patra, Aegion, Kalavrita i Akrata. Demana un bitllet per a Egio / Aegion.",
-              "Egio es pronuncia aproximadament «Éyio».",
-              "Pregunta també pel bitllet d’anada i tornada: pot haver-hi una tarifa amb descompte."
+              "A la finestreta Patra / Aegion / Kalavrita / Akrata, demaneu Egio / Aegion («Éyio»). Pregunteu pel bitllet d’anada i tornada."
             ],
             "alt": "Finestreta amb els noms Patra, Aegion, Kalavrita i Akrata",
-            "highlight": "≈ 30 € anada i tornada · preu orientatiu",
-            "note": "Les tarifes i els horaris poden canviar. Confirma el preu i les condicions de tornada a la taquilla."
+            "highlight": "≈ 30 € anada i tornada · preu orientatiu"
           },
           "step8": {
             "title": "Busca el teu autobús",
             "paragraphs": [
-              "Ves a l’autobús a l’hora indicada al bitllet. La zona de sortida que vam utilitzar és davant o a prop de la llibreria que es veu a la fotografia."
+              "Confirmeu l’hora i l’andana del vostre bitllet. La nostra sortida era prop de la llibreria de la fotografia."
             ],
-            "alt": "Zona de sortida dels autobusos al costat de la llibreria de l’estació",
-            "note": "Segons la nostra experiència, hi sol haver serveis aproximadament cada hora, però és orientatiu i pot canviar. Confirma sempre l’horari i el punt de sortida."
+            "alt": "Zona de sortida dels autobusos al costat de la llibreria de l’estació"
           },
           "step9": {
             "title": "Comprova que és l’autobús correcte",
             "paragraphs": [
-              "Busca la indicació Achaia. L’autobús pot mostrar Patra / Patras com a destinació principal, tot i que faci parada a Egio.",
-              "Abans de pujar-hi, confirma amb el conductor o el personal que para a Egio. Normalment us podran orientar en anglès bàsic."
+              "Busqueu Achaia o Patra / Patras. Abans de pujar, confirmeu amb el conductor que para a Egio."
             ],
             "alt": "Rètol Achaia sobre un autobús que indica Patra com a destinació",
             "highlight": "Achaia · Patra / Patras · confirma la parada a Egio"
@@ -400,7 +476,7 @@ export const translations = {
           "step10": {
             "title": "Relaxa’t i gaudeix del viatge",
             "paragraphs": [
-              "El trajecte dura aproximadament dues hores. Després de tants passos, toca seure i gaudir del paisatge: el mar, el pas pel canal de Corint, el golf de Corint i la costa del Peloponès."
+              "El bus regional triga aproximadament 2 h fins a Egio."
             ],
             "alt": "Vistes del mar i de la costa des de l’autobús cap a Egio",
             "highlight": "≈ 2 h de trajecte"
@@ -408,251 +484,11 @@ export const translations = {
           "step11": {
             "title": "Ja ets a Egio!",
             "paragraphs": [
-              "Baixa a l’estació d’autobusos del centre d’Egio.",
-              "Farem tot el possible per ser-hi i donar-vos la benvinguda."
+              "Baixeu a l’estació del centre d’Egio. Farem el possible per donar-vos la benvinguda."
             ]
           }
         }
-      },
-      map: {
-        title: 'Ruta fins a Egio',
-        chooseRoute: 'Mostra una ruta',
-        legend: { plane: 'Vol', bus: 'Autobús', car: 'Cotxe', ferry: 'Ferri' },
-        economy: 'Econòmica',
-        recommended: 'Recomanada',
-        adventure: 'Aventurera',
-        barcelona: 'Barcelona',
-        rome: 'Roma',
-        athens: 'Atenes',
-        athensAirport: 'Aeroport d’Atenes',
-        ktel: 'KTEL d’Atenes',
-        aigio: 'Egio',
-        patras: 'Patras',
-        ionianIslands: 'Illes Jòniques',
-        twoHours: '≈ 2 h',
-        thirtyMinutes: '≈ 30 min',
-        destination: 'Destinació de la boda',
-        plane: 'Avió',
-        bus: 'Bus X93',
-        regionalBus: 'Bus regional',
-        car: 'Cotxe',
-        ferry: 'Ferri / connexió',
-        schematic: 'Esquema orientatiu, no a escala. Els temps corresponen als trajectes en cotxe.',
-        descriptions: {
-          economy: 'Barcelona → Atenes en avió; Atenes → Egio en bus. Patras és a prop d’Egio i les illes Jòniques queden a l’oest.',
-          recommended: 'Barcelona → Atenes en avió; Atenes → Egio en cotxe, unes 2 hores.',
-          adventure: 'Barcelona → Roma → illes Jòniques en avió; connexió marítima cap a Patras segons l’illa; Patras → Egio en cotxe, uns 30 minuts.'
-        }
-      },
-      title: 'Viatge a Grècia',
-      subtitle: 'Com arribar a Egio des de Barcelona',
-      intro: 'Hem preparat diverses opcions per arribar a Egio, al Peloponès, segons el vostre pressupost, temps i estil de viatge.',
-      overviewTitle: 'Tres maneres d’arribar-hi',
-      detailsTitle: 'El viatge, pas a pas',
-      routeTitle: 'Ruta orientativa',
-      comfort: 'Comoditat',
-      cost: 'Cost',
-      time: 'Temps orientatiu',
-      idealFor: 'Ideal per a',
-      stepsTitle: 'El trajecte',
-      observations: 'A tenir en compte',
-      tipsTitle: 'Consells pràctics',
-      summaryTitle: 'Quina opció triem?',
-      summary: 'Per a la majoria de convidats, recomanem volar a Atenes i llogar un cotxe: facilita l’arribada, els desplaçaments per la zona i la tornada.',
-      note: 'Els preus i temps són orientatius i poden variar segons la temporada i la disponibilitat. Els imports de referència no són tarifes confirmades per a l’agost de 2027. El vol no està inclòs.',
-      sourcesTitle: 'Horaris i reserves',
-      routes: [
-        [
-          'Barcelona',
-          'Atenes',
-          'Egio'
-        ],
-        [
-          'Barcelona',
-          'Roma',
-          'Illes Jòniques',
-          'Patras',
-          'Egio'
-        ]
-      ],
-      routeNote: 'Esquema conceptual: la ruta per les illes depèn dels vols i les connexions marítimes disponibles.',
-      options: [
-        {
-          id: 'economy',
-          title: 'Opció 1 · Econòmica',
-          badge: 'Més econòmica',
-          description: 'Avió a Atenes i autobusos fins a Egio. Una arribada senzilla sense llogar cotxe.',
-          comfort: 'Amb transbordaments',
-          cost: 'Baix',
-          time: 'Segons enllaços i trànsit',
-          flow: [
-            'Vol',
-            'Bus X93',
-            'KTEL',
-            'Bus regional',
-            'Egio'
-          ],
-          steps: [
-            {
-              title: 'Barcelona → Atenes',
-              items: [
-                'Volar a l’aeroport d’Atenes.'
-              ]
-            },
-            {
-              title: 'De l’aeroport al bus regional',
-              items: [
-                'X93 → estació d’autobusos KTEL de Kifisos. L’opció més pràctica per continuar cap a Egio.',
-                'X95 → plaça Syntagma. Per visitar el centre d’Atenes; després cal anar a KTEL per separat.',
-                'Bus de l’aeroport: uns 6 € com a referència.'
-              ]
-            },
-            {
-              title: 'KTEL → Egio',
-              items: [
-                'Demanar a taquilla un bitllet a Egio i confirmar quin servei cap a Patras hi para.',
-                'Bus regional: uns 18 € com a referència; confirmar tarifa i parada abans del viatge.'
-              ]
-            }
-          ],
-          facts: [
-            {
-              label: 'Bus aeroport',
-              value: '≈ 6 €'
-            },
-            {
-              label: 'Bus regional',
-              value: '≈ 18 €'
-            }
-          ],
-          notes: [
-            'Consultar horaris i deixar marge entre el vol i el bus regional.',
-            'Indicar sempre Egio com a destinació a taquilla.'
-          ],
-          ideal: 'Qui vol estalviar i no li fa res viatjar en transport públic.',
-          conclusion: 'L’alternativa econòmica per arribar sense cotxe.'
-        },
-        {
-          id: 'recommended',
-          title: 'Opció 2 · Recomanada',
-          badge: 'La nostra recomanació',
-          description: 'Vol a Atenes i cotxe de lloguer des de l’aeroport. Més llibertat durant tota l’estada.',
-          comfort: 'Alta',
-          cost: 'Lloguer + despeses',
-          time: '≈ 2 h de conducció',
-          flow: [
-            'Vol',
-            'Cotxe de lloguer',
-            'Egio'
-          ],
-          steps: [
-            {
-              title: 'Barcelona → Atenes',
-              items: [
-                'Volar a l’aeroport d’Atenes.'
-              ]
-            },
-            {
-              title: 'Recollir el cotxe a l’aeroport',
-              items: [
-                'Reservar amb mesos d’antelació.',
-                'Comparar opcions a Skyscanner i consultar reserves a Rentalcars o DiscoverCars.',
-                'Triar assegurança a tot risc i quilòmetres il·limitats; revisar les condicions.'
-              ]
-            },
-            {
-              title: 'Conduir fins a Egio',
-              items: [
-                'Calcular unes 2 hores, segons el trànsit.',
-                'Prioritzar les autopistes: tenen peatges, però faciliten el trajecte i estalvien temps respecte a carreteres secundàries.'
-              ]
-            }
-          ],
-          facts: [
-            {
-              label: 'Aeroport → Egio',
-              value: '≈ 2 h'
-            },
-            {
-              label: 'Gasolina de referència',
-              value: '≈ 2 €/l'
-            }
-          ],
-          notes: [
-            'Preveure lloguer, peatges i combustible; el preu de la gasolina pot variar.',
-            'Llibertat per arribar a Egio, visitar platges i pobles i tornar a l’aeroport.'
-          ],
-          ideal: 'Qui prioritza comoditat, flexibilitat i llibertat de moviment.',
-          conclusion: 'L’opció més còmoda i pràctica per a la majoria.'
-        },
-        {
-          id: 'adventure',
-          title: 'Opció 3 · Aventurers',
-          badge: 'Més aventurera',
-          description: 'Combinar la boda amb una ruta per les illes Jòniques, a l’oest de Grècia.',
-          comfort: 'Més organització',
-          cost: 'Variable',
-          time: 'Segons ruta + ≈ 30 min des de Patras',
-          flow: [
-            'Vol amb escala',
-            'Illa Jònica',
-            'Ferri / enllaç',
-            'Patras',
-            'Cotxe',
-            'Egio'
-          ],
-          steps: [
-            {
-              title: 'Barcelona → Roma → illes Jòniques',
-              items: [
-                'Valorar una escala a Roma segons els vols disponibles.',
-                'Corfú, Lefkada i Cefalònia són idees per a la ruta; comprovar l’aeroport d’accés i les connexions de cada illa.',
-                'Organitzar allotjament i mobilitat interna amb antelació.'
-              ]
-            },
-            {
-              title: 'Connectar amb el continent',
-              items: [
-                'Consultar el port i el ferri segons l’illa: no totes tenen connexió directa amb Patras.',
-                'Per a Cefalònia, consultar la ruta Sami–Patras.',
-                'Ferri: 15–20 € com a referència inicial, pendent de confirmar segons el trajecte; no és una tarifa comuna a totes les illes.'
-              ]
-            },
-            {
-              title: 'Patras → Egio → Atenes',
-              items: [
-                'Llogar un cotxe a Patras i conduir uns 30 minuts fins a Egio.',
-                'Consultar si es pot retornar a l’aeroport d’Atenes i el possible suplement.',
-                'Després de la boda, tornar per Atenes i aprofitar per visitar la ciutat abans del vol a Barcelona.'
-              ]
-            }
-          ],
-          facts: [
-            {
-              label: 'Ferri de referència',
-              value: '≈ 15–20 €'
-            },
-            {
-              label: 'Patras → Egio',
-              value: '≈ 30 min'
-            }
-          ],
-          notes: [
-            'Coordinar vols, allotjament, ferris i cotxe abans de reservar.',
-            'La ruta i el cost depenen de l’illa i de les connexions disponibles.'
-          ],
-          ideal: 'Qui vol allargar el viatge i descobrir illes i altres zones del país.',
-          conclusion: 'L’alternativa per convertir la boda en unes vacances per Grècia.'
-        }
-      ],
-      tips: [
-        'Reservar el cotxe amb antelació.',
-        'Valorar les autopistes per estalviar temps.',
-        'Indicar Egio a la taquilla del bus.',
-        'Revisar horaris de busos i ferris.',
-        'Preveure peatges i gasolina.',
-        'Per a la majoria, cotxe des d’Atenes.'
-      ]
+      }
     },
     nav: {
       information: 'Informació',
@@ -970,49 +806,130 @@ export const translations = {
       photoAlt: "Espacio de celebración de Liopetro"
     },
     travel: {
-      economicGuide: {
+      "title": "Viaje a Grecia",
+      "subtitle": "Cómo llegar a Egio desde Barcelona",
+      "detailsLabel": "Ver cómo llegar",
+      "hideDetails": "Cerrar las instrucciones",
+      "note": "Precios y tiempos orientativos, sin vuelos. Confirmad tarifas y conexiones para agosto de 2027.",
+      "sourcesTitle": "Horarios y reservas",
+      "map": {
+        "title": "Ruta hasta Egio",
+        "chooseRoute": "Mostrar una ruta",
+        "legend": {
+          "plane": "Vuelo",
+          "bus": "Autobús",
+          "car": "Coche",
+          "ferry": "Ferry"
+        },
+        "economy": "Económica",
+        "recommended": "Recomendada",
+        "adventure": "Aventurera",
+        "barcelona": "Barcelona",
+        "rome": "Roma",
+        "athens": "Atenas",
+        "athensAirport": "Aeropuerto de Atenas",
+        "ktel": "KTEL de Atenas",
+        "aigio": "Egio",
+        "patras": "Patras",
+        "ionianIslands": "Islas Jónicas",
+        "twoHours": "≈ 2 h",
+        "thirtyMinutes": "≈ 30 min",
+        "destination": "Destino de la boda",
+        "plane": "Avión",
+        "bus": "Bus X93",
+        "regionalBus": "Bus regional",
+        "car": "Coche",
+        "ferry": "Ferry / conexión",
+        "schematic": "Esquema orientativo, no a escala. Los tiempos corresponden a los trayectos en coche.",
+        "descriptions": {
+          "economy": "Barcelona → Atenas en avión; Atenas → Egio en bus. Patras está cerca de Egio y las islas Jónicas quedan al oeste.",
+          "recommended": "Barcelona → Atenas en avión; Atenas → Egio en coche, unas 2 horas.",
+          "adventure": "Barcelona → Roma → islas Jónicas en avión; conexión marítima hacia Patras según la isla; Patras → Egio en coche, unos 30 minutos."
+        }
+      },
+      "routeNote": "Esquema conceptual: la ruta por las islas depende de los vuelos y las conexiones marítimas disponibles.",
+      "options": [
+        {
+          "id": "economy",
+          "title": "Económica",
+          "methods": "Avión + autobuses",
+          "sequence": "Barcelona → Atenas → KTEL Kifissos → Egio",
+          "description": "Para llegar sin coche y ahorrar.",
+          "cost": "X93 ≈ 5,50 € · bus regional ≈ 18 €",
+          "time": "KTEL → Egio ≈ 2 h + traslado y esperas",
+          "steps": [
+            "Volad a Atenas. En el aeropuerto, comprad el billete y tomad el X93 hasta KTEL de Kifissos.",
+            "En KTEL, pedid un billete a Egio / Aegion (≈ 18 €). Preguntad por la ida y vuelta (referencia ≈ 30 €).",
+            "Confirmad el andén, la hora y que el bus hacia Patras para en Egio. Dejad margen entre el vuelo y los autobuses."
+          ],
+          "notes": [
+            "El X95 va a Syntagma, en el centro de Atenas. Si lo elegís, tendréis que llegar a KTEL por vuestra cuenta."
+          ]
+        },
+        {
+          "id": "recommended",
+          "title": "Recomendada",
+          "methods": "Avión + coche de alquiler",
+          "sequence": "Barcelona → Aeropuerto de Atenas → Egio",
+          "description": "Nuestra elección para moveros con libertad durante la estancia.",
+          "cost": "Alquiler + peajes + combustible",
+          "time": "Aeropuerto → Egio ≈ 2 h",
+          "steps": [
+            "Volad a Atenas y recoged el coche en el aeropuerto.",
+            "Reservad con meses de antelación. Comparad precios y revisad la cobertura a todo riesgo y los kilómetros ilimitados.",
+            "Conducid hacia Egio por autopista. Preved peajes y unas 2 h, según el tráfico."
+          ],
+          "notes": [
+            "Gasolina de referencia ≈ 2 €/l; el precio puede variar. Incluidla en el presupuesto."
+          ]
+        },
+        {
+          "id": "adventure",
+          "title": "Aventurera",
+          "methods": "Avión + ferri + coche",
+          "sequence": "Barcelona → Roma → Islas Jónicas → Patras → Egio",
+          "description": "Para combinar la boda con unas vacaciones en las islas.",
+          "cost": "Coste variable · ferri de referencia ≈ 15–20 €",
+          "time": "Patras → Egio ≈ 30 min en coche",
+          "steps": [
+            "Explorad Barcelona → Roma → islas Jónicas según los vuelos disponibles. Corfú, Lefkada y Cefalonia son ideas; confirmad el aeropuerto de acceso y la movilidad de cada isla.",
+            "Confirmad puerto y ferri: no todas las islas conectan directamente con Patras. Para Cefalonia, consultad Sami–Patras. Los 15–20 € son una referencia pendiente de confirmar por trayecto.",
+            "En Patras, alquilad un coche para llegar a Egio. Consultad si se puede devolver en el aeropuerto de Atenas y el suplemento.",
+            "Vuelta: Egio → Atenas → Barcelona. Podéis aprovechar para visitar Atenas antes del vuelo."
+          ],
+          "notes": [
+            "Coordinad vuelos, alojamiento, ferris y coche antes de reservar. La ruta depende de la isla y de las conexiones disponibles."
+          ]
+        }
+      ],
+      "economicGuide": {
         "title": "Guía paso a paso",
         "subtitle": "Aeropuerto de Atenas → Egio",
         "stepCount": "11 pasos · 10 fotografías",
-        "openGuide": "Ver guía paso a paso",
+        "openGuide": "Guía con fotografías · Aeropuerto → Egio",
         "closeGuide": "Cerrar guía paso a paso",
         "stepLabel": "PASO {number} DE {total}",
-        "disclaimer": "Precios, frecuencias y horarios orientativos. Recomendamos comprobar la información actualizada antes del viaje.",
+        "disclaimer": "Fotografías de nuestro trayecto. Confirmad precios, horarios y andenes antes de viajar.",
         "steps": {
           "step1": {
             "title": "Compra el billete del autobús",
             "paragraphs": [
-              "Al salir del aeropuerto de Atenas, sigue las indicaciones hacia los autobuses. En el exterior encontrarás las ventanillas Travel Tickets.",
-              "Compra allí el billete de los autobuses del aeropuerto. No hace falta indicar un destino concreto: estos autobuses tienen una tarifa única."
+              "En el exterior del aeropuerto, seguid las señales de bus y comprad el billete en Travel Tickets."
             ],
             "alt": "Ventanilla Travel Tickets del aeropuerto de Atenas para comprar el billete del autobús",
-            "highlight": "5,50 € aprox.",
-            "note": "Precio aproximado · puede cambiar."
+            "highlight": "5,50 € aprox."
           },
           "step2": {
             "title": "Busca el bus X93",
             "paragraphs": [
-              "Cerca de las ventanillas encontrarás la parada del X93. Es el autobús que recomendamos para continuar directamente hacia Egio.",
-              "El X93 no pasa por el centro de Atenas. ¿Quieres visitar primero el centro? En ese caso, toma el X95 hacia la plaza Syntagma."
+              "Tomad el X93 hacia KTEL de Kifissos. El X95 va al centro: después necesitaréis otro traslado a KTEL."
             ],
-            "alt": "Señal de la parada del X93 en el aeropuerto de Atenas",
-            "busOptions": [
-              {
-                "line": "X93",
-                "route": "Aeropuerto → KTEL de Kifissos → continuar hacia Egio",
-                "note": "Recomendado para ir directamente hacia Egio; en KTEL hay que cambiar de autobús."
-              },
-              {
-                "line": "X95",
-                "route": "Aeropuerto → plaza Syntagma → centro de Atenas",
-                "note": "Para visitar Atenas primero. Después tendrás que organizar el traslado a KTEL para continuar hacia Egio."
-              }
-            ]
+            "alt": "Señal de la parada del X93 en el aeropuerto de Atenas"
           },
           "step3": {
             "title": "Baja en la última parada",
             "paragraphs": [
-              "Permanece en el X93 hasta la última parada: la estación de autobuses KTEL de Kifissos, en Atenas. Aquí termina este primer trayecto."
+              "Bajad en la última parada del X93: KTEL de Kifissos."
             ],
             "alt": "Zona cubierta de autobuses de la estación KTEL de Kifissos, al final del recorrido del X93",
             "highlight": "Última parada · KTEL de Kifissos"
@@ -1020,7 +937,7 @@ export const translations = {
           "step4": {
             "title": "Busca «Tickets Office»",
             "paragraphs": [
-              "Una vez en KTEL, busca el edificio o la zona con el cartel Tickets Office. Aquí comprarás el billete para continuar hasta Egio."
+              "Buscad el cartel Tickets Office para llegar a las taquillas."
             ],
             "alt": "Entrada a la zona de venta de billetes con el cartel Tickets Office",
             "highlight": "Tickets Office"
@@ -1028,41 +945,36 @@ export const translations = {
           "step5": {
             "title": "Sigue el pasillo",
             "paragraphs": [
-              "Continúa por el pasillo largo que lleva a la zona de venta de billetes. La fotografía te ayudará a orientarte."
+              "Seguid el pasillo con líneas de colores hasta las taquillas."
             ],
             "alt": "Pasillo largo con líneas de colores en el suelo que lleva hacia las taquillas"
           },
           "step6": {
             "title": "Entra en el vestíbulo",
             "paragraphs": [
-              "Al llegar al vestíbulo, busca la ventanilla situada cerca de la columna de la fotografía. Allí podrás comprar el billete hacia Egio."
+              "En el vestíbulo, buscad la ventanilla junto a la columna de la fotografía."
             ],
             "alt": "Vestíbulo de las taquillas de KTEL con la columna como punto de referencia"
           },
           "step7": {
             "title": "Compra el billete para Egio",
             "paragraphs": [
-              "Busca la ventanilla con destinos como Patra, Aegion, Kalavrita y Akrata. Pide un billete para Egio / Aegion.",
-              "Egio se pronuncia aproximadamente «Éyio».",
-              "Pregunta también por el billete de ida y vuelta: puede existir una tarifa con descuento."
+              "En la ventanilla Patra / Aegion / Kalavrita / Akrata, pedid Egio / Aegion («Éyio»). Preguntad por el billete de ida y vuelta."
             ],
             "alt": "Ventanilla con los nombres Patra, Aegion, Kalavrita y Akrata",
-            "highlight": "≈ 30 € ida y vuelta · precio orientativo",
-            "note": "Las tarifas y los horarios pueden cambiar. Confirma el precio y las condiciones de vuelta en la taquilla."
+            "highlight": "≈ 30 € ida y vuelta · precio orientativo"
           },
           "step8": {
             "title": "Busca tu autobús",
             "paragraphs": [
-              "Dirígete al autobús a la hora indicada en el billete. La zona de salida que utilizamos está delante o cerca de la librería que aparece en la fotografía."
+              "Confirmad la hora y el andén del billete. Nuestra salida estaba cerca de la librería de la fotografía."
             ],
-            "alt": "Zona de salida de los autobuses junto a la librería de la estación",
-            "note": "Según nuestra experiencia, suele haber servicios aproximadamente cada hora, pero es orientativo y puede cambiar. Confirma siempre el horario y el punto de salida."
+            "alt": "Zona de salida de los autobuses junto a la librería de la estación"
           },
           "step9": {
             "title": "Comprueba que es el autobús correcto",
             "paragraphs": [
-              "Busca la indicación Achaia. El autobús puede mostrar Patra / Patras como destino principal, aunque haga parada en Egio.",
-              "Antes de subir, confirma con el conductor o el personal que para en Egio. Normalmente podrán orientaros en inglés básico."
+              "Buscad Achaia o Patra / Patras. Antes de subir, confirmad con el conductor que para en Egio."
             ],
             "alt": "Cartel Achaia sobre un autobús que indica Patra como destino",
             "highlight": "Achaia · Patra / Patras · confirma la parada en Egio"
@@ -1070,7 +982,7 @@ export const translations = {
           "step10": {
             "title": "Relájate y disfruta del viaje",
             "paragraphs": [
-              "El trayecto dura aproximadamente dos horas. Después de tantos pasos, toca sentarse y disfrutar del paisaje: el mar, el paso por el canal de Corinto, el golfo de Corinto y la costa del Peloponeso."
+              "El bus regional tarda aproximadamente 2 h hasta Egio."
             ],
             "alt": "Vistas del mar y de la costa desde el autobús hacia Egio",
             "highlight": "≈ 2 h de trayecto"
@@ -1078,251 +990,11 @@ export const translations = {
           "step11": {
             "title": "¡Ya estás en Egio!",
             "paragraphs": [
-              "Baja en la estación de autobuses del centro de Egio.",
-              "Haremos todo lo posible para estar allí y daros la bienvenida."
+              "Bajad en la estación del centro de Egio. Haremos lo posible por daros la bienvenida."
             ]
           }
         }
-      },
-      map: {
-        title: 'Ruta hasta Egio',
-        chooseRoute: 'Mostrar una ruta',
-        legend: { plane: 'Vuelo', bus: 'Autobús', car: 'Coche', ferry: 'Ferry' },
-        economy: 'Económica',
-        recommended: 'Recomendada',
-        adventure: 'Aventurera',
-        barcelona: 'Barcelona',
-        rome: 'Roma',
-        athens: 'Atenas',
-        athensAirport: 'Aeropuerto de Atenas',
-        ktel: 'KTEL de Atenas',
-        aigio: 'Egio',
-        patras: 'Patras',
-        ionianIslands: 'Islas Jónicas',
-        twoHours: '≈ 2 h',
-        thirtyMinutes: '≈ 30 min',
-        destination: 'Destino de la boda',
-        plane: 'Avión',
-        bus: 'Bus X93',
-        regionalBus: 'Bus regional',
-        car: 'Coche',
-        ferry: 'Ferry / conexión',
-        schematic: 'Esquema orientativo, no a escala. Los tiempos corresponden a los trayectos en coche.',
-        descriptions: {
-          economy: 'Barcelona → Atenas en avión; Atenas → Egio en bus. Patras está cerca de Egio y las islas Jónicas quedan al oeste.',
-          recommended: 'Barcelona → Atenas en avión; Atenas → Egio en coche, unas 2 horas.',
-          adventure: 'Barcelona → Roma → islas Jónicas en avión; conexión marítima hacia Patras según la isla; Patras → Egio en coche, unos 30 minutos.'
-        }
-      },
-      title: 'Viaje a Grecia',
-      subtitle: 'Cómo llegar a Egio desde Barcelona',
-      intro: 'Hemos preparado varias opciones para llegar a Egio, en el Peloponeso, según vuestro presupuesto, tiempo y estilo de viaje.',
-      overviewTitle: 'Tres maneras de llegar',
-      detailsTitle: 'El viaje, paso a paso',
-      routeTitle: 'Ruta orientativa',
-      comfort: 'Comodidad',
-      cost: 'Coste',
-      time: 'Tiempo orientativo',
-      idealFor: 'Ideal para',
-      stepsTitle: 'El trayecto',
-      observations: 'A tener en cuenta',
-      tipsTitle: 'Consejos prácticos',
-      summaryTitle: '¿Qué opción elegimos?',
-      summary: 'Para la mayoría de invitados, recomendamos volar a Atenas y alquilar un coche: facilita la llegada, los desplazamientos por la zona y la vuelta.',
-      note: 'Los precios y tiempos son orientativos y pueden cambiar según la temporada y la disponibilidad. Los importes de referencia no son tarifas confirmadas para agosto de 2027. El vuelo no está incluido.',
-      sourcesTitle: 'Horarios y reservas',
-      routes: [
-        [
-          'Barcelona',
-          'Atenas',
-          'Egio'
-        ],
-        [
-          'Barcelona',
-          'Roma',
-          'Islas Jónicas',
-          'Patras',
-          'Egio'
-        ]
-      ],
-      routeNote: 'Esquema conceptual: la ruta por las islas depende de los vuelos y las conexiones marítimas disponibles.',
-      options: [
-        {
-          id: 'economy',
-          title: 'Opción 1 · Económica',
-          badge: 'Más económica',
-          description: 'Avión a Atenas y autobuses hasta Egio. Una llegada sencilla sin alquilar coche.',
-          comfort: 'Con transbordos',
-          cost: 'Bajo',
-          time: 'Según enlaces y tráfico',
-          flow: [
-            'Vuelo',
-            'Bus X93',
-            'KTEL',
-            'Bus regional',
-            'Egio'
-          ],
-          steps: [
-            {
-              title: 'Barcelona → Atenas',
-              items: [
-                'Volar al aeropuerto de Atenas.'
-              ]
-            },
-            {
-              title: 'Del aeropuerto al autobús regional',
-              items: [
-                'X93 → estación de autobuses KTEL de Kifisos. La opción más práctica para seguir hacia Egio.',
-                'X95 → plaza Syntagma. Para visitar el centro de Atenas; después hay que desplazarse a KTEL por separado.',
-                'Bus del aeropuerto: unos 6 € como referencia.'
-              ]
-            },
-            {
-              title: 'KTEL → Egio',
-              items: [
-                'Pedir en taquilla un billete a Egio y confirmar qué servicio hacia Patras para allí.',
-                'Bus regional: unos 18 € como referencia; confirmar tarifa y parada antes del viaje.'
-              ]
-            }
-          ],
-          facts: [
-            {
-              label: 'Bus aeropuerto',
-              value: '≈ 6 €'
-            },
-            {
-              label: 'Bus regional',
-              value: '≈ 18 €'
-            }
-          ],
-          notes: [
-            'Consultar horarios y dejar margen entre el vuelo y el bus regional.',
-            'Indicar siempre Egio como destino en taquilla.'
-          ],
-          ideal: 'Quienes buscan ahorrar y no les importa viajar en transporte público.',
-          conclusion: 'La alternativa económica para llegar sin coche.'
-        },
-        {
-          id: 'recommended',
-          title: 'Opción 2 · Recomendada',
-          badge: 'Nuestra recomendación',
-          description: 'Vuelo a Atenas y coche de alquiler desde el aeropuerto. Más libertad durante toda la estancia.',
-          comfort: 'Alta',
-          cost: 'Alquiler + gastos',
-          time: '≈ 2 h de conducción',
-          flow: [
-            'Vuelo',
-            'Coche de alquiler',
-            'Egio'
-          ],
-          steps: [
-            {
-              title: 'Barcelona → Atenas',
-              items: [
-                'Volar al aeropuerto de Atenas.'
-              ]
-            },
-            {
-              title: 'Recoger el coche en el aeropuerto',
-              items: [
-                'Reservar con meses de antelación.',
-                'Comparar opciones en Skyscanner y consultar reservas en Rentalcars o DiscoverCars.',
-                'Elegir seguro a todo riesgo y kilómetros ilimitados; revisar las condiciones.'
-              ]
-            },
-            {
-              title: 'Conducir hasta Egio',
-              items: [
-                'Calcular unas 2 horas, según el tráfico.',
-                'Priorizar las autopistas: tienen peajes, pero facilitan el trayecto y ahorran tiempo frente a carreteras secundarias.'
-              ]
-            }
-          ],
-          facts: [
-            {
-              label: 'Aeropuerto → Egio',
-              value: '≈ 2 h'
-            },
-            {
-              label: 'Gasolina de referencia',
-              value: '≈ 2 €/l'
-            }
-          ],
-          notes: [
-            'Presupuestar alquiler, peajes y combustible; el precio de la gasolina puede variar.',
-            'Libertad para llegar a Egio, visitar playas y pueblos y volver al aeropuerto.'
-          ],
-          ideal: 'Quienes priorizan comodidad, flexibilidad y libertad de movimiento.',
-          conclusion: 'La opción más cómoda y práctica para la mayoría.'
-        },
-        {
-          id: 'adventure',
-          title: 'Opción 3 · Aventureros',
-          badge: 'Más aventurera',
-          description: 'Combinar la boda con una ruta por las islas Jónicas, al oeste de Grecia.',
-          comfort: 'Más organización',
-          cost: 'Variable',
-          time: 'Según ruta + ≈ 30 min desde Patras',
-          flow: [
-            'Vuelo con escala',
-            'Isla Jónica',
-            'Ferry / enlace',
-            'Patras',
-            'Coche',
-            'Egio'
-          ],
-          steps: [
-            {
-              title: 'Barcelona → Roma → islas Jónicas',
-              items: [
-                'Valorar una escala en Roma según los vuelos disponibles.',
-                'Corfú, Lefkada y Cefalonia son ideas para la ruta; comprobar el aeropuerto de acceso y las conexiones de cada isla.',
-                'Organizar alojamiento y movilidad interna con antelación.'
-              ]
-            },
-            {
-              title: 'Conectar con el continente',
-              items: [
-                'Consultar el puerto y el ferry según la isla: no todas tienen conexión directa con Patras.',
-                'Para Cefalonia, consultar la ruta Sami–Patras.',
-                'Ferry: 15–20 € como referencia inicial, pendiente de confirmar según trayecto; no es una tarifa común a todas las islas.'
-              ]
-            },
-            {
-              title: 'Patras → Egio → Atenas',
-              items: [
-                'Alquilar un coche en Patras y conducir unos 30 minutos hasta Egio.',
-                'Consultar si se puede devolver en el aeropuerto de Atenas y el posible suplemento.',
-                'Después de la boda, volver por Atenas y aprovechar para visitar la ciudad antes del vuelo a Barcelona.'
-              ]
-            }
-          ],
-          facts: [
-            {
-              label: 'Ferry de referencia',
-              value: '≈ 15–20 €'
-            },
-            {
-              label: 'Patras → Egio',
-              value: '≈ 30 min'
-            }
-          ],
-          notes: [
-            'Coordinar vuelos, alojamiento, ferris y coche antes de reservar.',
-            'La ruta y su coste dependen de la isla y de las conexiones disponibles.'
-          ],
-          ideal: 'Quienes quieren alargar el viaje y descubrir islas y otras zonas del país.',
-          conclusion: 'La alternativa para convertir la boda en unas vacaciones por Grecia.'
-        }
-      ],
-      tips: [
-        'Reservar el coche con antelación.',
-        'Valorar las autopistas para ahorrar tiempo.',
-        'Indicar Egio en la taquilla del bus.',
-        'Revisar horarios de buses y ferris.',
-        'Tener en cuenta peajes y gasolina.',
-        'Para la mayoría, coche desde Atenas.'
-      ]
+      }
     },
     nav: {
       information: 'Información',
@@ -1640,49 +1312,130 @@ export const translations = {
       photoAlt: "Ο χώρος εκδηλώσεων στο Λιόπετρο"
     },
     travel: {
-      economicGuide: {
+      "title": "Ταξίδι στην Ελλάδα",
+      "subtitle": "Από τη Βαρκελώνη στο Αίγιο",
+      "detailsLabel": "Πώς θα φτάσετε",
+      "hideDetails": "Κλείσιμο οδηγιών",
+      "note": "Ενδεικτικές τιμές και χρόνοι, χωρίς πτήσεις. Επιβεβαιώστε τιμές και συνδέσεις για τον Αύγουστο του 2027.",
+      "sourcesTitle": "Δρομολόγια και κρατήσεις",
+      "map": {
+        "title": "Διαδρομή προς το Αίγιο",
+        "chooseRoute": "Επιλογή διαδρομής",
+        "legend": {
+          "plane": "Πτήση",
+          "bus": "Λεωφορείο",
+          "car": "Αυτοκίνητο",
+          "ferry": "Πλοίο"
+        },
+        "economy": "Οικονομική",
+        "recommended": "Προτεινόμενη",
+        "adventure": "Περιπέτεια",
+        "barcelona": "Βαρκελώνη",
+        "rome": "Ρώμη",
+        "athens": "Αθήνα",
+        "athensAirport": "Αεροδρόμιο Αθήνας",
+        "ktel": "ΚΤΕΛ Αθήνας",
+        "aigio": "Αίγιο",
+        "patras": "Πάτρα",
+        "ionianIslands": "Ιόνια νησιά",
+        "twoHours": "≈ 2 ώρες",
+        "thirtyMinutes": "≈ 30 λεπτά",
+        "destination": "Προορισμός του γάμου",
+        "plane": "Αεροπλάνο",
+        "bus": "Λεωφορείο X93",
+        "regionalBus": "Υπεραστικό λεωφορείο",
+        "car": "Αυτοκίνητο",
+        "ferry": "Πλοίο / σύνδεση",
+        "schematic": "Ενδεικτικό σχήμα, χωρίς κλίμακα. Οι χρόνοι αφορούν διαδρομές με αυτοκίνητο.",
+        "descriptions": {
+          "economy": "Βαρκελώνη → Αθήνα με αεροπλάνο, Αθήνα → Αίγιο με λεωφορείο. Η Πάτρα είναι κοντά στο Αίγιο και τα Ιόνια νησιά βρίσκονται δυτικά.",
+          "recommended": "Βαρκελώνη → Αθήνα με αεροπλάνο, Αθήνα → Αίγιο με αυτοκίνητο, περίπου 2 ώρες.",
+          "adventure": "Βαρκελώνη → Ρώμη → Ιόνια νησιά με αεροπλάνο, θαλάσσια σύνδεση προς Πάτρα ανάλογα με το νησί, Πάτρα → Αίγιο με αυτοκίνητο, περίπου 30 λεπτά."
+        }
+      },
+      "routeNote": "Ενδεικτικό σχήμα: η διαδρομή μέσω των νησιών εξαρτάται από τις διαθέσιμες πτήσεις και ακτοπλοϊκές συνδέσεις.",
+      "options": [
+        {
+          "id": "economy",
+          "title": "Οικονομική",
+          "methods": "Αεροπλάνο + λεωφορεία",
+          "sequence": "Βαρκελώνη → Αθήνα → ΚΤΕΛ Κηφισού → Αίγιο",
+          "description": "Για οικονομική άφιξη χωρίς αυτοκίνητο.",
+          "cost": "X93 ≈ 5,50 € · υπεραστικό ≈ 18 €",
+          "time": "ΚΤΕΛ → Αίγιο ≈ 2 ώρες + μεταφορά και αναμονές",
+          "steps": [
+            "Πετάξτε στην Αθήνα. Στο αεροδρόμιο, αγοράστε εισιτήριο και πάρτε το X93 μέχρι το ΚΤΕΛ Κηφισού.",
+            "Στο ΚΤΕΛ, ζητήστε εισιτήριο για Αίγιο / Aegion (≈ 18 €). Ρωτήστε για εισιτήριο με επιστροφή (ενδεικτικά ≈ 30 €).",
+            "Επιβεβαιώστε την αποβάθρα, την ώρα και ότι το λεωφορείο προς Πάτρα σταματά στο Αίγιο. Αφήστε χρόνο μεταξύ πτήσης και λεωφορείων."
+          ],
+          "notes": [
+            "Το X95 πηγαίνει στο Σύνταγμα, στο κέντρο της Αθήνας. Αν το επιλέξετε, θα χρειαστεί ξεχωριστή μετακίνηση στο ΚΤΕΛ."
+          ]
+        },
+        {
+          "id": "recommended",
+          "title": "Προτεινόμενη",
+          "methods": "Αεροπλάνο + ενοικιαζόμενο αυτοκίνητο",
+          "sequence": "Βαρκελώνη → Αεροδρόμιο Αθήνας → Αίγιο",
+          "description": "Η πρότασή μας για ελευθερία στις μετακινήσεις σας.",
+          "cost": "Ενοικίαση + διόδια + καύσιμα",
+          "time": "Αεροδρόμιο → Αίγιο ≈ 2 ώρες",
+          "steps": [
+            "Πετάξτε στην Αθήνα και παραλάβετε το αυτοκίνητο στο αεροδρόμιο.",
+            "Κάντε κράτηση αρκετούς μήνες νωρίτερα. Συγκρίνετε τιμές και ελέγξτε την πλήρη ασφαλιστική κάλυψη και τα απεριόριστα χιλιόμετρα.",
+            "Οδηγήστε προς Αίγιο μέσω αυτοκινητοδρόμου. Υπολογίστε διόδια και περίπου 2 ώρες, ανάλογα με την κίνηση."
+          ],
+          "notes": [
+            "Ενδεικτική βενζίνη ≈ 2 €/λ. Η τιμή αλλάζει· υπολογίστε την στα έξοδα."
+          ]
+        },
+        {
+          "id": "adventure",
+          "title": "Περιπέτεια",
+          "methods": "Αεροπλάνο + πλοίο + αυτοκίνητο",
+          "sequence": "Βαρκελώνη → Ρώμη → Ιόνια νησιά → Πάτρα → Αίγιο",
+          "description": "Για να συνδυάσετε τον γάμο με διακοπές στα νησιά.",
+          "cost": "Μεταβλητό κόστος · ενδεικτικό πλοίο ≈ 15–20 €",
+          "time": "Πάτρα → Αίγιο ≈ 30 λεπτά με αυτοκίνητο",
+          "steps": [
+            "Εξετάστε Βαρκελώνη → Ρώμη → Ιόνια νησιά ανάλογα με τις διαθέσιμες πτήσεις. Κέρκυρα, Λευκάδα και Κεφαλονιά είναι ιδέες· επιβεβαιώστε αεροδρόμιο πρόσβασης και μετακινήσεις σε κάθε νησί.",
+            "Επιβεβαιώστε λιμάνι και πλοίο: δεν συνδέονται όλα τα νησιά απευθείας με την Πάτρα. Για Κεφαλονιά, δείτε Σάμη–Πάτρα. Τα 15–20 € είναι ενδεικτικά και χρειάζονται επιβεβαίωση ανά διαδρομή.",
+            "Στην Πάτρα, νοικιάστε αυτοκίνητο για το Αίγιο. Ρωτήστε αν επιτρέπεται επιστροφή στο αεροδρόμιο της Αθήνας και αν υπάρχει επιπλέον χρέωση.",
+            "Επιστροφή: Αίγιο → Αθήνα → Βαρκελώνη. Μπορείτε να επισκεφτείτε την Αθήνα πριν από την πτήση."
+          ],
+          "notes": [
+            "Συντονίστε πτήσεις, διαμονή, πλοία και αυτοκίνητο πριν κάνετε κρατήσεις. Η διαδρομή εξαρτάται από το νησί και τις διαθέσιμες συνδέσεις."
+          ]
+        }
+      ],
+      "economicGuide": {
         "title": "Οδηγός βήμα προς βήμα",
         "subtitle": "Αεροδρόμιο Αθηνών → Αίγιο",
         "stepCount": "11 βήματα · 10 φωτογραφίες",
-        "openGuide": "Άνοιγμα του οδηγού",
+        "openGuide": "Οδηγός με φωτογραφίες · Αεροδρόμιο → Αίγιο",
         "closeGuide": "Κλείσιμο του οδηγού",
         "stepLabel": "ΒΗΜΑ {number} ΑΠΟ {total}",
-        "disclaimer": "Οι τιμές, η συχνότητα και τα ωράρια είναι ενδεικτικά. Σας προτείνουμε να ελέγξετε τις ενημερωμένες πληροφορίες πριν από το ταξίδι.",
+        "disclaimer": "Φωτογραφίες από τη διαδρομή μας. Επιβεβαιώστε τιμές, ωράρια και αποβάθρες πριν ταξιδέψετε.",
         "steps": {
           "step1": {
             "title": "Αγόρασε εισιτήριο για το λεωφορείο",
             "paragraphs": [
-              "Βγαίνοντας από το αεροδρόμιο της Αθήνας, ακολούθησε τις πινακίδες προς τα λεωφορεία. Στον εξωτερικό χώρο θα βρεις τα εκδοτήρια Travel Tickets.",
-              "Εκεί θα αγοράσεις το εισιτήριο για τα λεωφορεία του αεροδρομίου. Δεν χρειάζεται να δηλώσεις συγκεκριμένο προορισμό: οι γραμμές αυτές έχουν ενιαία τιμή εισιτηρίου."
+              "Έξω από το αεροδρόμιο, ακολουθήστε τις πινακίδες των λεωφορείων και αγοράστε εισιτήριο στο Travel Tickets."
             ],
             "alt": "Εκδοτήριο Travel Tickets στο αεροδρόμιο Αθηνών για εισιτήρια λεωφορείου",
-            "highlight": "Περίπου 5,50 €",
-            "note": "Ενδεικτική τιμή · μπορεί να αλλάξει."
+            "highlight": "Περίπου 5,50 €"
           },
           "step2": {
             "title": "Βρες το λεωφορείο X93",
             "paragraphs": [
-              "Κοντά στα εκδοτήρια θα βρεις τη στάση του X93. Αυτό προτείνουμε για να συνεχίσεις κατευθείαν προς το Αίγιο.",
-              "Το X93 δεν περνά από το κέντρο της Αθήνας. Θέλεις να επισκεφτείς πρώτα το κέντρο; Τότε πάρε το X95 προς την πλατεία Συντάγματος."
+              "Πάρτε το X93 για ΚΤΕΛ Κηφισού. Το X95 πηγαίνει στο κέντρο· μετά χρειάζεται άλλη μετακίνηση στο ΚΤΕΛ."
             ],
-            "alt": "Πινακίδα της στάσης του X93 στο αεροδρόμιο Αθηνών",
-            "busOptions": [
-              {
-                "line": "X93",
-                "route": "Αεροδρόμιο → ΚΤΕΛ Κηφισού → συνέχεια προς Αίγιο",
-                "note": "Η πρότασή μας για να πας κατευθείαν προς το Αίγιο. Στο ΚΤΕΛ αλλάζεις λεωφορείο."
-              },
-              {
-                "line": "X95",
-                "route": "Αεροδρόμιο → πλατεία Συντάγματος → κέντρο Αθήνας",
-                "note": "Για μια επίσκεψη στην Αθήνα πρώτα. Μετά θα χρειαστεί να οργανώσεις τη μετακίνησή σου προς το ΚΤΕΛ για να συνεχίσεις προς Αίγιο."
-              }
-            ]
+            "alt": "Πινακίδα της στάσης του X93 στο αεροδρόμιο Αθηνών"
           },
           "step3": {
             "title": "Κατέβα στην τελευταία στάση",
             "paragraphs": [
-              "Μείνε στο X93 μέχρι την τελευταία στάση: τον σταθμό ΚΤΕΛ Κηφισού στην Αθήνα. Εδώ τελειώνει το πρώτο σκέλος της διαδρομής."
+              "Κατεβείτε στην τελευταία στάση του X93: ΚΤΕΛ Κηφισού."
             ],
             "alt": "Στεγασμένος χώρος λεωφορείων στο ΚΤΕΛ Κηφισού, στο τέλος της διαδρομής του X93",
             "highlight": "Τελευταία στάση · ΚΤΕΛ Κηφισού"
@@ -1690,7 +1443,7 @@ export const translations = {
           "step4": {
             "title": "Βρες την πινακίδα «Tickets Office»",
             "paragraphs": [
-              "Στο ΚΤΕΛ, αναζήτησε το κτίριο ή τον χώρο με την πινακίδα Tickets Office. Εδώ θα αγοράσεις το εισιτήριο για το Αίγιο."
+              "Αναζητήστε την πινακίδα Tickets Office για τα εκδοτήρια."
             ],
             "alt": "Είσοδος προς τα εκδοτήρια με την πινακίδα Tickets Office",
             "highlight": "Tickets Office"
@@ -1698,41 +1451,36 @@ export const translations = {
           "step5": {
             "title": "Ακολούθησε τον διάδρομο",
             "paragraphs": [
-              "Προχώρησε στον μακρύ διάδρομο που οδηγεί στα εκδοτήρια. Η φωτογραφία θα σε βοηθήσει να προσανατολιστείς."
+              "Ακολουθήστε τον διάδρομο με τις χρωματιστές γραμμές μέχρι τα εκδοτήρια."
             ],
             "alt": "Μακρύς διάδρομος με χρωματιστές γραμμές στο δάπεδο που οδηγεί στα εκδοτήρια"
           },
           "step6": {
             "title": "Μπες στην αίθουσα των εκδοτηρίων",
             "paragraphs": [
-              "Μόλις μπεις στην αίθουσα, αναζήτησε το εκδοτήριο κοντά στην κολόνα της φωτογραφίας. Εκεί θα αγοράσεις εισιτήριο για το Αίγιο."
+              "Στην αίθουσα, βρείτε το εκδοτήριο δίπλα στην κολόνα της φωτογραφίας."
             ],
             "alt": "Αίθουσα εκδοτηρίων του ΚΤΕΛ με την κολόνα ως σημείο αναφοράς"
           },
           "step7": {
             "title": "Αγόρασε εισιτήριο για το Αίγιο",
             "paragraphs": [
-              "Βρες το εκδοτήριο που αναγράφει προορισμούς όπως Patra, Aegion, Kalavrita και Akrata. Ζήτησε εισιτήριο για Αίγιο — Egio / Aegion στις λατινικές επιγραφές.",
-              "Για τους φίλους μας που δεν μιλούν ελληνικά, το Egio προφέρεται περίπου «Éyio».",
-              "Ρώτησε και για εισιτήριο με επιστροφή: μπορεί να υπάρχει έκπτωση."
+              "Στο εκδοτήριο Patra / Aegion / Kalavrita / Akrata, ζητήστε Αίγιο / Aegion. Ρωτήστε για εισιτήριο με επιστροφή."
             ],
             "alt": "Εκδοτήριο με τους προορισμούς Patra, Aegion, Kalavrita και Akrata",
-            "highlight": "≈ 30 € με επιστροφή · ενδεικτική τιμή",
-            "note": "Οι τιμές και τα δρομολόγια μπορεί να αλλάξουν. Επιβεβαίωσε την τιμή και τους όρους της επιστροφής στο εκδοτήριο."
+            "highlight": "≈ 30 € με επιστροφή · ενδεικτική τιμή"
           },
           "step8": {
             "title": "Βρες το λεωφορείο σου",
             "paragraphs": [
-              "Πήγαινε στο λεωφορείο την ώρα που αναγράφεται στο εισιτήριο. Το σημείο αναχώρησης που χρησιμοποιήσαμε βρίσκεται μπροστά ή κοντά στο βιβλιοπωλείο της φωτογραφίας."
+              "Επιβεβαιώστε ώρα και αποβάθρα στο εισιτήριο. Εμείς αναχωρήσαμε κοντά στο βιβλιοπωλείο της φωτογραφίας."
             ],
-            "alt": "Χώρος αναχώρησης λεωφορείων δίπλα στο βιβλιοπωλείο του σταθμού",
-            "note": "Από την εμπειρία μας, συνήθως υπάρχουν δρομολόγια περίπου κάθε ώρα, αλλά αυτό είναι ενδεικτικό και μπορεί να αλλάξει. Επιβεβαίωσε πάντα την ώρα και το σημείο αναχώρησης."
+            "alt": "Χώρος αναχώρησης λεωφορείων δίπλα στο βιβλιοπωλείο του σταθμού"
           },
           "step9": {
             "title": "Βεβαιώσου ότι είναι το σωστό λεωφορείο",
             "paragraphs": [
-              "Αναζήτησε την πινακίδα Achaia. Το λεωφορείο μπορεί να γράφει Πάτρα / Patra / Patras ως κύριο προορισμό, παρότι σταματά στο Αίγιο.",
-              "Πριν ανέβεις, επιβεβαίωσε με τον οδηγό ή το προσωπικό ότι σταματά στο Αίγιο. Συνήθως μπορούν να σας βοηθήσουν και με βασικά αγγλικά."
+              "Αναζητήστε Achaia ή Patra / Patras. Πριν ανεβείτε, επιβεβαιώστε με τον οδηγό ότι σταματά στο Αίγιο."
             ],
             "alt": "Πινακίδα Achaia πάνω από λεωφορείο με προορισμό την Πάτρα",
             "highlight": "Achaia · Patra / Patras · επιβεβαίωσε τη στάση στο Αίγιο"
@@ -1740,7 +1488,7 @@ export const translations = {
           "step10": {
             "title": "Χαλάρωσε και απόλαυσε τη διαδρομή",
             "paragraphs": [
-              "Η διαδρομή διαρκεί περίπου δύο ώρες. Ύστερα από τόσα βήματα, ήρθε η ώρα να καθίσεις και να απολαύσεις το τοπίο: τη θάλασσα, το πέρασμα από τη διώρυγα της Κορίνθου, τον Κορινθιακό κόλπο και τις ακτές της Πελοποννήσου."
+              "Το υπεραστικό λεωφορείο χρειάζεται περίπου 2 ώρες μέχρι το Αίγιο."
             ],
             "alt": "Θέα στη θάλασσα και την ακτή από το λεωφορείο προς το Αίγιο",
             "highlight": "≈ 2 ώρες διαδρομής"
@@ -1748,251 +1496,11 @@ export const translations = {
           "step11": {
             "title": "Έφτασες στο Αίγιο!",
             "paragraphs": [
-              "Κατέβα στον σταθμό λεωφορείων στο κέντρο του Αιγίου.",
-              "Θα κάνουμε ό,τι μπορούμε για να είμαστε εκεί και να σας υποδεχτούμε."
+              "Κατεβείτε στον σταθμό στο κέντρο του Αιγίου. Θα κάνουμε ό,τι μπορούμε για να σας υποδεχτούμε."
             ]
           }
         }
-      },
-      map: {
-        title: 'Διαδρομή προς το Αίγιο',
-        chooseRoute: 'Επιλογή διαδρομής',
-        legend: { plane: 'Πτήση', bus: 'Λεωφορείο', car: 'Αυτοκίνητο', ferry: 'Πλοίο' },
-        economy: 'Οικονομική',
-        recommended: 'Προτεινόμενη',
-        adventure: 'Περιπέτεια',
-        barcelona: 'Βαρκελώνη',
-        rome: 'Ρώμη',
-        athens: 'Αθήνα',
-        athensAirport: 'Αεροδρόμιο Αθήνας',
-        ktel: 'ΚΤΕΛ Αθήνας',
-        aigio: 'Αίγιο',
-        patras: 'Πάτρα',
-        ionianIslands: 'Ιόνια νησιά',
-        twoHours: '≈ 2 ώρες',
-        thirtyMinutes: '≈ 30 λεπτά',
-        destination: 'Προορισμός του γάμου',
-        plane: 'Αεροπλάνο',
-        bus: 'Λεωφορείο X93',
-        regionalBus: 'Υπεραστικό λεωφορείο',
-        car: 'Αυτοκίνητο',
-        ferry: 'Πλοίο / σύνδεση',
-        schematic: 'Ενδεικτικό σχήμα, χωρίς κλίμακα. Οι χρόνοι αφορούν διαδρομές με αυτοκίνητο.',
-        descriptions: {
-          economy: 'Βαρκελώνη → Αθήνα με αεροπλάνο, Αθήνα → Αίγιο με λεωφορείο. Η Πάτρα είναι κοντά στο Αίγιο και τα Ιόνια νησιά βρίσκονται δυτικά.',
-          recommended: 'Βαρκελώνη → Αθήνα με αεροπλάνο, Αθήνα → Αίγιο με αυτοκίνητο, περίπου 2 ώρες.',
-          adventure: 'Βαρκελώνη → Ρώμη → Ιόνια νησιά με αεροπλάνο, θαλάσσια σύνδεση προς Πάτρα ανάλογα με το νησί, Πάτρα → Αίγιο με αυτοκίνητο, περίπου 30 λεπτά.'
-        }
-      },
-      title: 'Ταξίδι στην Ελλάδα',
-      subtitle: 'Από τη Βαρκελώνη στο Αίγιο',
-      intro: 'Ετοιμάσαμε διαφορετικές επιλογές για να φτάσετε στο Αίγιο, στην Πελοπόννησο, ανάλογα με τον προϋπολογισμό, τον χρόνο και το στιλ του ταξιδιού σας.',
-      overviewTitle: 'Τρεις τρόποι για να φτάσετε',
-      detailsTitle: 'Το ταξίδι, βήμα βήμα',
-      routeTitle: 'Ενδεικτική διαδρομή',
-      comfort: 'Άνεση',
-      cost: 'Κόστος',
-      time: 'Ενδεικτικός χρόνος',
-      idealFor: 'Ιδανική για',
-      stepsTitle: 'Η διαδρομή',
-      observations: 'Τι να προσέξετε',
-      tipsTitle: 'Πρακτικές συμβουλές',
-      summaryTitle: 'Τι προτείνουμε;',
-      summary: 'Για τους περισσότερους καλεσμένους προτείνουμε πτήση προς Αθήνα και ενοικίαση αυτοκινήτου, για εύκολη άφιξη, μετακινήσεις στην περιοχή και επιστροφή.',
-      note: 'Οι τιμές και οι χρόνοι είναι ενδεικτικοί και αλλάζουν ανάλογα με την εποχή και τη διαθεσιμότητα. Τα ποσά αναφοράς δεν είναι επιβεβαιωμένες τιμές για τον Αύγουστο του 2027. Η πτήση δεν περιλαμβάνεται.',
-      sourcesTitle: 'Δρομολόγια και κρατήσεις',
-      routes: [
-        [
-          'Βαρκελώνη',
-          'Αθήνα',
-          'Αίγιο'
-        ],
-        [
-          'Βαρκελώνη',
-          'Ρώμη',
-          'Ιόνια νησιά',
-          'Πάτρα',
-          'Αίγιο'
-        ]
-      ],
-      routeNote: 'Ενδεικτικό σχήμα: η διαδρομή μέσω των νησιών εξαρτάται από τις διαθέσιμες πτήσεις και ακτοπλοϊκές συνδέσεις.',
-      options: [
-        {
-          id: 'economy',
-          title: 'Επιλογή 1 · Οικονομική',
-          badge: 'Πιο οικονομική',
-          description: 'Πτήση προς Αθήνα και λεωφορεία μέχρι το Αίγιο, χωρίς ενοικίαση αυτοκινήτου.',
-          comfort: 'Με μετεπιβιβάσεις',
-          cost: 'Χαμηλό',
-          time: 'Ανάλογα με συνδέσεις και κίνηση',
-          flow: [
-            'Πτήση',
-            'Λεωφορείο X93',
-            'ΚΤΕΛ',
-            'Υπεραστικό λεωφορείο',
-            'Αίγιο'
-          ],
-          steps: [
-            {
-              title: 'Βαρκελώνη → Αθήνα',
-              items: [
-                'Πτήση προς το αεροδρόμιο της Αθήνας.'
-              ]
-            },
-            {
-              title: 'Από το αεροδρόμιο στο ΚΤΕΛ',
-              items: [
-                'X93 → σταθμός ΚΤΕΛ Κηφισού. Η πιο πρακτική επιλογή για συνέχεια προς Αίγιο.',
-                'X95 → πλατεία Συντάγματος. Για μια επίσκεψη στο κέντρο· μετά χρειάζεται ξεχωριστή μετακίνηση προς το ΚΤΕΛ.',
-                'Λεωφορείο αεροδρομίου: περίπου 6 € ως ποσό αναφοράς.'
-              ]
-            },
-            {
-              title: 'ΚΤΕΛ → Αίγιο',
-              items: [
-                'Ζητήστε εισιτήριο για Αίγιο και επιβεβαιώστε ποιο δρομολόγιο προς Πάτρα σταματά εκεί.',
-                'Υπεραστικό λεωφορείο: περίπου 18 € ως ποσό αναφοράς. Επιβεβαιώστε τιμή και στάση πριν το ταξίδι.'
-              ]
-            }
-          ],
-          facts: [
-            {
-              label: 'Λεωφορείο αεροδρομίου',
-              value: '≈ 6 €'
-            },
-            {
-              label: 'Υπεραστικό λεωφορείο',
-              value: '≈ 18 €'
-            }
-          ],
-          notes: [
-            'Ελέγξτε τα δρομολόγια και αφήστε χρόνο μεταξύ πτήσης και λεωφορείου.',
-            'Δηλώστε πάντα το Αίγιο ως προορισμό στο εκδοτήριο.'
-          ],
-          ideal: 'Όσους θέλουν οικονομία και δεν τους πειράζουν οι δημόσιες συγκοινωνίες.',
-          conclusion: 'Η οικονομική λύση για άφιξη χωρίς αυτοκίνητο.'
-        },
-        {
-          id: 'recommended',
-          title: 'Επιλογή 2 · Προτεινόμενη',
-          badge: 'Η πρότασή μας',
-          description: 'Πτήση προς Αθήνα και ενοικίαση αυτοκινήτου στο αεροδρόμιο, για ελευθερία σε όλη τη διαμονή.',
-          comfort: 'Υψηλή',
-          cost: 'Ενοικίαση + έξοδα',
-          time: '≈ 2 ώρες οδήγησης',
-          flow: [
-            'Πτήση',
-            'Ενοικίαση αυτοκινήτου',
-            'Αίγιο'
-          ],
-          steps: [
-            {
-              title: 'Βαρκελώνη → Αθήνα',
-              items: [
-                'Πτήση προς το αεροδρόμιο της Αθήνας.'
-              ]
-            },
-            {
-              title: 'Παραλαβή αυτοκινήτου στο αεροδρόμιο',
-              items: [
-                'Κάντε κράτηση αρκετούς μήνες νωρίτερα.',
-                'Συγκρίνετε επιλογές στο Skyscanner και δείτε κρατήσεις στα Rentalcars ή DiscoverCars.',
-                'Επιλέξτε πλήρη ασφαλιστική κάλυψη και απεριόριστα χιλιόμετρα· ελέγξτε τους όρους.'
-              ]
-            },
-            {
-              title: 'Οδήγηση μέχρι το Αίγιο',
-              items: [
-                'Υπολογίστε περίπου 2 ώρες, ανάλογα με την κίνηση.',
-                'Προτιμήστε τους αυτοκινητοδρόμους: έχουν διόδια, αλλά διευκολύνουν τη διαδρομή και εξοικονομούν χρόνο.'
-              ]
-            }
-          ],
-          facts: [
-            {
-              label: 'Αεροδρόμιο → Αίγιο',
-              value: '≈ 2 ώρες'
-            },
-            {
-              label: 'Ενδεικτική βενζίνη',
-              value: '≈ 2 €/λ.'
-            }
-          ],
-          notes: [
-            'Υπολογίστε ενοικίαση, διόδια και καύσιμα· η τιμή της βενζίνης αλλάζει.',
-            'Ελευθερία για άφιξη στο Αίγιο, παραλίες, κοντινά χωριά και επιστροφή στο αεροδρόμιο.'
-          ],
-          ideal: 'Όσους δίνουν προτεραιότητα στην άνεση και την ευελιξία.',
-          conclusion: 'Η πιο άνετη και πρακτική επιλογή για τους περισσότερους.'
-        },
-        {
-          id: 'adventure',
-          title: 'Επιλογή 3 · Περιπέτεια',
-          badge: 'Πιο περιπετειώδης',
-          description: 'Συνδυάστε τον γάμο με ένα ταξίδι στα Ιόνια νησιά, στη δυτική Ελλάδα.',
-          comfort: 'Περισσότερη οργάνωση',
-          cost: 'Μεταβλητό',
-          time: 'Ανάλογα με τη διαδρομή + ≈ 30 λεπτά από Πάτρα',
-          flow: [
-            'Πτήση με ανταπόκριση',
-            'Ιόνιο νησί',
-            'Πλοίο / σύνδεση',
-            'Πάτρα',
-            'Αυτοκίνητο',
-            'Αίγιο'
-          ],
-          steps: [
-            {
-              title: 'Βαρκελώνη → Ρώμη → Ιόνια νησιά',
-              items: [
-                'Εξετάστε ανταπόκριση στη Ρώμη, ανάλογα με τις διαθέσιμες πτήσεις.',
-                'Κέρκυρα, Λευκάδα και Κεφαλονιά είναι ιδέες για τη διαδρομή· ελέγξτε το αεροδρόμιο πρόσβασης και τις συνδέσεις κάθε νησιού.',
-                'Οργανώστε έγκαιρα διαμονή και μετακινήσεις στο νησί.'
-              ]
-            },
-            {
-              title: 'Σύνδεση με την ηπειρωτική Ελλάδα',
-              items: [
-                'Ελέγξτε λιμάνι και πλοίο ανά νησί: δεν έχουν όλα απευθείας σύνδεση με την Πάτρα.',
-                'Για την Κεφαλονιά, δείτε τη γραμμή Σάμη–Πάτρα.',
-                'Πλοίο: 15–20 € ως αρχικό ποσό αναφοράς, με επιβεβαίωση ανά διαδρομή· δεν είναι κοινή τιμή για όλα τα νησιά.'
-              ]
-            },
-            {
-              title: 'Πάτρα → Αίγιο → Αθήνα',
-              items: [
-                'Νοικιάστε αυτοκίνητο στην Πάτρα και οδηγήστε περίπου 30 λεπτά ως το Αίγιο.',
-                'Ρωτήστε αν επιτρέπεται επιστροφή στο αεροδρόμιο της Αθήνας και αν υπάρχει επιπλέον χρέωση.',
-                'Μετά τον γάμο, επιστρέψτε μέσω Αθήνας, ίσως με μια επίσκεψη στην πόλη πριν την πτήση για Βαρκελώνη.'
-              ]
-            }
-          ],
-          facts: [
-            {
-              label: 'Ενδεικτικό πλοίο',
-              value: '≈ 15–20 €'
-            },
-            {
-              label: 'Πάτρα → Αίγιο',
-              value: '≈ 30 λεπτά'
-            }
-          ],
-          notes: [
-            'Συντονίστε πτήσεις, διαμονή, πλοία και αυτοκίνητο πριν κάνετε κρατήσεις.',
-            'Η διαδρομή και το κόστος εξαρτώνται από το νησί και τις διαθέσιμες συνδέσεις.'
-          ],
-          ideal: 'Όσους θέλουν να παρατείνουν το ταξίδι και να γνωρίσουν νησιά και άλλες περιοχές.',
-          conclusion: 'Η επιλογή για να συνδυάσετε τον γάμο με διακοπές στην Ελλάδα.'
-        }
-      ],
-      tips: [
-        'Κλείστε αυτοκίνητο εγκαίρως.',
-        'Προτιμήστε αυτοκινητοδρόμους για εξοικονόμηση χρόνου.',
-        'Δηλώστε Αίγιο στο εκδοτήριο του ΚΤΕΛ.',
-        'Ελέγξτε δρομολόγια λεωφορείων και πλοίων.',
-        'Υπολογίστε διόδια και καύσιμα.',
-        'Για τους περισσότερους, αυτοκίνητο από Αθήνα.'
-      ]
+      }
     },
     nav: {
       information: 'Πληροφορίες',

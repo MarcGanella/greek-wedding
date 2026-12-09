@@ -20,14 +20,16 @@ export default function Program() {
   return (
     <main className="program-page" lang={currentLanguage}>
       <header className="program-header">
-        <h1>{text.title}</h1>
-        <p className="program-subtitle">{text.subtitle}</p>
-        {SHOW_WEDDING_SCHEDULE && (
-          <>
+        <div>
+          <p className="program-subtitle">{text.subtitle}</p>
+          <h1>{text.title}</h1>
+        </div>
+        <div className="program-note">
+          {SHOW_WEDDING_SCHEDULE && (
             <p className="program-provisional">{text.provisional}</p>
-            <p>{text.provisionalNote}</p>
-          </>
-        )}
+          )}
+          <p>{text.provisionalNote}</p>
+        </div>
       </header>
 
       <section
@@ -57,15 +59,6 @@ export default function Program() {
           </ol>
         </section>
       )}
-
-      <footer className={SHOW_WEDDING_SCHEDULE ? "program-note" : undefined}>
-        {SHOW_WEDDING_SCHEDULE && (
-          <p>
-            <strong>{text.provisional}</strong>
-          </p>
-        )}
-        <p>{text.provisionalNote}</p>
-      </footer>
     </main>
   );
 }

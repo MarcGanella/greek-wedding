@@ -1,7 +1,7 @@
+import { useState } from 'react'
 import { useOutletContext } from 'react-router-dom'
 import { translations } from '../../i18n/translations.js'
 import GreeceRouteMap from '../../components/Travel/GreeceRouteMap.jsx'
-import TravelRoute from '../../components/Travel/TravelRoute.jsx'
 import TransportIcon from '../../components/Travel/TransportIcon.jsx'
 import TravelRouteGuide from '../../components/TravelRouteGuide/TravelRouteGuide.jsx'
 import './Travel.css'
@@ -12,158 +12,72 @@ const transportModes = {
   adventure: ['plane', 'ferry', 'car'],
 }
 
-const routeStops = {
-  economy: [
-    { location: 'barcelona', transport: 'plane' },
-    { location: 'athensAirport', transport: 'bus' },
-    { location: 'ktel', transport: 'bus', transportLabel: 'regionalBus' },
-    { location: 'aigio', destination: true },
-  ],
+const resources = {
+  economy: [{ label: 'OASA · X93 / X95', href: 'https://www.oasa.gr/en/visit-athens/airport-express-bus-lines/' }],
   recommended: [
-    { location: 'barcelona', transport: 'plane' },
-    { location: 'athensAirport', transport: 'car', detail: 'twoHours' },
-    { location: 'aigio', destination: true },
+    { label: 'Skyscanner', href: 'https://www.skyscanner.net/carhire' },
+    { label: 'Rentalcars', href: 'https://www.rentalcars.com/' },
+    { label: 'DiscoverCars', href: 'https://www.discovercars.com/' },
   ],
-  adventure: [
-    { location: 'barcelona', transport: 'plane' },
-    { location: 'rome', transport: 'plane' },
-    { location: 'ionianIslands', transport: 'ferry' },
-    { location: 'patras', transport: 'car', detail: 'thirtyMinutes' },
-    { location: 'aigio', destination: true, transport: 'car' },
-    { location: 'athensAirport', transport: 'plane' },
-    { location: 'barcelona' },
-  ],
-}
-
-function TransportIcons({ optionId }) {
-  return (
-    <span className="travel-transports" aria-hidden="true">
-      {transportModes[optionId].map(mode => (
-        <TransportIcon key={mode} type={mode} />
-      ))}
-    </span>
-  )
-}
-
-function scrollToOption(optionId) {
-  const section = document.getElementById(`travel-${optionId}`)
-  if (!section) return
-
-  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-  section.focus({ preventScroll: true })
-  // Include the shared heading when navigating to the first option.
-  const scrollTarget = optionId === 'economy' ? section.parentElement : section
-  scrollTarget.scrollIntoView({
-    behavior: prefersReducedMotion ? 'instant' : 'smooth',
-    block: 'start',
-  })
-}
-
-function TravelOptionCard({ option, text }) {
-  return (
-    <article className={`travel-card${option.id === 'recommended' ? ' travel-card--recommended' : ''}`}>
-      <span className="travel-badge">{option.badge}</span>
-      <TransportIcons optionId={option.id} />
-      <h3><button className="travel-card-button" type="button" onClick={() => scrollToOption(option.id)}>{option.title}</button></h3>
-      <p>{option.description}</p>
-      <dl className="travel-metrics">
-        <div><dt>{text.comfort}</dt><dd>{option.comfort}</dd></div>
-        <div><dt>{text.cost}</dt><dd>{option.cost}</dd></div>
-        <div><dt>{text.time}</dt><dd>{option.time}</dd></div>
-      </dl>
-    </article>
-  )
+  adventure: [{ label: 'Levante Ferries', href: 'https://www.levanteferries.com/en/routes/' }],
 }
 
 export default function Travel() {
   const { currentLanguage } = useOutletContext()
   const text = translations[currentLanguage].travel
+  const [selectedRoute, setSelectedRoute] = useState('recommended')
+  const options = ['recommended', 'economy', 'adventure'].map(id => text.options.find(option => option.id === id))
 
   return (
     <main className="travel-page" lang={currentLanguage}>
-      <section className="travel-hero" aria-labelledby="travel-title">
-        <h1 id="travel-title">{text.title}</h1>
+      <header className="travel-hero">
         <p className="travel-subtitle">{text.subtitle}</p>
-        <p>{text.intro}</p>
-      </section>
+        <h1>{text.title}</h1>
+        <p className="travel-disclaimer">{text.note}</p>
+      </header>
 
-      <GreeceRouteMap text={text.map} note={text.routeNote} />
-
-      <section className="travel-overview" aria-labelledby="travel-overview-title">
-        <h2 id="travel-overview-title">{text.overviewTitle}</h2>
-        <div className="travel-cards">
-          {text.options.map(option => <TravelOptionCard key={option.id} option={option} text={text} />)}
-        </div>
-      </section>
-
-      <section className="travel-options" aria-labelledby="travel-options-title">
-        <h2 id="travel-options-title">{text.detailsTitle}</h2>
-        {text.options.map(option => (
-          <article className="travel-option" id={`travel-${option.id}`} key={option.id} tabIndex={-1} aria-labelledby={`travel-${option.id}-title`}>
-            <div className="travel-option-heading">
-              <span className="travel-badge">{option.badge}</span>
-              <TransportIcons optionId={option.id} />
-            </div>
-            <h3 id={`travel-${option.id}-title`}>{option.title}</h3>
-            <p>{option.description}</p>
-            <TravelRoute
-              label={`${option.title} · ${text.stepsTitle}`}
-              destinationLabel={text.map.destination}
-              stops={routeStops[option.id].map(stop => ({
-                ...stop,
-                location: text.map[stop.location],
-                transportLabel: text.map[stop.transportLabel || stop.transport],
-                detail: text.map[stop.detail],
-              }))}
-            />
-            <div className="travel-option-body">
-              <div>
-                <h4>{text.stepsTitle}</h4>
-                <ol className="travel-steps">
-                  {option.steps.map(step => (
-                    <li key={step.title}>
-                      <h5>{step.title}</h5>
-                      <ul>{step.items.map(item => <li key={item}>{item}</li>)}</ul>
-                    </li>
-                  ))}
-                </ol>
-              </div>
-              <div className="travel-option-aside">
-                <dl className="travel-facts">
-                  {option.facts.map(fact => <div key={fact.label}><dt>{fact.label}</dt><dd>{fact.value}</dd></div>)}
-                </dl>
-                <h4>{text.observations}</h4>
-                <ul className="travel-notes">{option.notes.map(note => <li key={note}>{note}</li>)}</ul>
-                <div className="travel-ideal">
-                  <h4>{text.idealFor}</h4>
-                  <p>{option.ideal}</p>
+      <div className="travel-planner">
+        <GreeceRouteMap text={text.map} note={text.routeNote} route={selectedRoute} onRouteChange={setSelectedRoute} />
+        <div className="travel-options">
+          {options.map(option => (
+            <article
+              className={`travel-option${option.id === 'recommended' ? ' travel-option--recommended' : ''}`}
+              id={`travel-${option.id}`}
+              key={option.id}
+              data-selected={selectedRoute === option.id}
+              aria-labelledby={`travel-${option.id}-title`}
+            >
+              <details className="travel-details">
+                <summary onClick={() => setSelectedRoute(option.id)}>
+                  <h2 id={`travel-${option.id}-title`}>{option.title}</h2>
+                  <span className="travel-methods">
+                    <span className="travel-transports" aria-hidden="true">
+                      {transportModes[option.id].map(mode => <TransportIcon key={mode} type={mode} />)}
+                    </span>
+                    {option.methods}
+                  </span>
+                  <span className="travel-route-sequence">{option.sequence}</span>
+                  <span className="travel-purpose">{option.description}</span>
+                  <span className="travel-estimates"><span>{option.time}</span><span>{option.cost}</span></span>
+                  <span className="travel-details-label">
+                    <span className="travel-open-label">{text.detailsLabel}</span>
+                    <span className="travel-close-label">{text.hideDetails}</span>
+                    <span className="travel-details-symbol" aria-hidden="true">+</span>
+                  </span>
+                </summary>
+                <div className="travel-instructions">
+                  <ol>{option.steps.map(step => <li key={step}>{step}</li>)}</ol>
+                  {option.notes.map(note => <p key={note}>{note}</p>)}
+                  <ul className="travel-resources" aria-label={text.sourcesTitle}>
+                    {resources[option.id].map(resource => <li key={resource.href}><a href={resource.href}>{resource.label} ↗</a></li>)}
+                  </ul>
                 </div>
-              </div>
-            </div>
-            <p className="travel-conclusion">{option.conclusion}</p>
-            {option.id === 'economy' && <TravelRouteGuide text={text.economicGuide} />}
-          </article>
-        ))}
-      </section>
-
-      <section className="travel-tips" aria-labelledby="travel-tips-title">
-        <h2 id="travel-tips-title">{text.tipsTitle}</h2>
-        <ul>{text.tips.map(tip => <li key={tip}>{tip}</li>)}</ul>
-      </section>
-
-      <section className="travel-summary" aria-labelledby="travel-summary-title">
-        <h2 id="travel-summary-title">{text.summaryTitle}</h2>
-        <p>{text.summary}</p>
-        <h3>{text.sourcesTitle}</h3>
-        <ul className="travel-resources">
-          <li><a href="https://www.oasa.gr/en/visit-athens/airport-express-bus-lines/">OASA · X93 / X95</a></li>
-          <li><a href="https://www.levanteferries.com/en/routes/">Levante Ferries</a></li>
-          <li><a href="https://www.skyscanner.net/carhire">Skyscanner</a></li>
-          <li><a href="https://www.rentalcars.com/">Rentalcars</a></li>
-          <li><a href="https://www.discovercars.com/">DiscoverCars</a></li>
-        </ul>
-        <p className="travel-muted travel-disclaimer">{text.note}</p>
-      </section>
+              </details>
+              {option.id === 'economy' && <TravelRouteGuide text={text.economicGuide} onOpen={() => setSelectedRoute('economy')} />}
+            </article>
+          ))}
+        </div>
+      </div>
     </main>
   )
 }

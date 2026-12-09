@@ -1,4 +1,4 @@
-import { useId, useState } from 'react'
+import { useId } from 'react'
 import TransportIcon from './TransportIcon.jsx'
 import './GreeceRouteMap.css'
 
@@ -14,8 +14,7 @@ function MapTransport({ type, x, y }) {
   )
 }
 
-export default function GreeceRouteMap({ text, note }) {
-  const [route, setRoute] = useState('recommended')
+export default function GreeceRouteMap({ text, note, route, onRouteChange }) {
   const id = useId()
   const isAdventure = route === 'adventure'
   const groundTransport = route === 'economy' ? 'bus' : 'car'
@@ -25,7 +24,7 @@ export default function GreeceRouteMap({ text, note }) {
       <h2 id={`${id}-heading`}>{text.title}</h2>
       <div className="greece-map__controls" role="group" aria-label={text.chooseRoute}>
         {routeOptions.map(option => (
-          <button key={option} type="button" aria-pressed={route === option} onClick={() => setRoute(option)}>
+          <button key={option} type="button" aria-pressed={route === option} aria-controls={`travel-${option}`} onClick={() => onRouteChange(option)}>
             {text[option]}
           </button>
         ))}
@@ -101,7 +100,7 @@ export default function GreeceRouteMap({ text, note }) {
           </g>
         </svg>
         <ul className="greece-map__legend">
-          {transportModes.map(mode => (
+          {(isAdventure ? ['plane', 'ferry', 'car'] : ['plane', groundTransport]).map(mode => (
             <li key={mode} className={`greece-map__legend-item greece-map__legend-item--${mode}`}>
               <span className="greece-map__legend-line" aria-hidden="true" />
               <TransportIcon type={mode} />
