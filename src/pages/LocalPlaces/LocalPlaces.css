@@ -1,93 +1,64 @@
-.local-places-page { padding-bottom: 1rem; }
-
-.local-places-page h1,
-.local-places-page h2,
-.local-places-page h3 {
-  margin: 0 0 1rem;
-  color: var(--color-blue-dark);
-  font-family: var(--font-heading);
-  font-weight: 400;
-  line-height: 1.25;
+.local-places-page {
+  --places-gutter: clamp(1.25rem, 5vw, 4.5rem);
+  --places-rule: rgb(229 191 134 / 45%);
+  font-size: clamp(1.125rem, 1.5vw, 1.3125rem);
+  line-height: 1.48;
 }
 
-.local-places-page h1 { font-size: clamp(2rem, 6vw, 2.75rem); }
-.local-places-page h2 { font-size: clamp(1.5rem, 4vw, 1.875rem); }
-.local-places-page h3 { font-size: 1.375rem; }
-.local-places-page p { margin: 0 0 1rem; }
-.local-places-header { margin-bottom: 1.5rem; }
-.beaches-section { display: grid; gap: 1.5rem; }
-.beaches-intro { max-width: 48rem; }
-.beaches-intro p { margin-bottom: 0; }
-
-.beaches-notice {
-  padding: 1rem;
-  border: 1px solid var(--color-gold-soft);
-  border-left: 4px solid var(--color-olive);
-  border-radius: 0.25rem;
-  background: var(--color-paper);
+.local-places-page :is(h1, h2, h3, p) { margin: 0; }
+.local-places-page :is(h1, h2, h3) { font-weight: 400; line-height: 1.1; text-wrap: balance; }
+.local-places-page h2 { font-size: clamp(2.125rem, 4vw, 3.75rem); }
+.local-places-page h3 { margin-top: .65rem; font-size: clamp(1.5rem, 2.4vw, 2rem); }
+.local-places-page h3 a {
+  display: inline-flex;
+  align-items: baseline;
+  gap: .45em;
+  min-height: 2.75rem;
+  padding-block: .3rem;
+  text-decoration: none;
 }
+.local-places-page h3 a span { color: var(--gold); font-size: .65em; }
+.local-places-page h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
+.local-places-page h3 a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 
-.beaches-notice ul { margin: 0; padding-left: 1.25rem; }
-.beaches-notice li + li { margin-top: 0.5rem; }
-.beaches-list { display: grid; gap: 1.5rem; }
-
-@media (min-width: 52rem) {
-  .beaches-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-
-.aigio-section {
-  display: grid;
-  gap: 1.5rem;
-  margin-top: 2.5rem;
-  padding-top: 2rem;
-  border-top: 1px solid var(--color-gold-soft);
-}
-
-.aigio-intro { max-width: 48rem; }
-.aigio-intro p:last-child { margin-bottom: 0; }
-.aigio-subtitle { color: var(--color-olive-dark); font-size: 1.125rem; }
-
-.aigio-photos,
-.aigio-areas {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 1.5rem;
-}
-
-.aigio-photos img {
-  display: block;
+.local-places-header img {
   width: 100%;
   height: auto;
-  border-radius: 0.25rem;
+  mask-image: linear-gradient(black 80%, transparent);
 }
-
-.aigio-highlights {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  list-style: none;
-  padding: 0;
-  margin: 0;
+.local-places-heading {
+  position: relative;
+  padding: .5rem var(--places-gutter) 2rem;
+  max-width: 38rem;
 }
-
-.aigio-highlights li {
-  padding: 0.25rem 0.625rem;
-  border-radius: 0.25rem;
-  background: var(--color-paper);
-  color: var(--color-olive-dark);
-  font-size: 0.875rem;
+.local-places-heading h1 {
+  font-size: clamp(2.75rem, 6vw, 6rem);
+  font-style: italic;
+  letter-spacing: -.025em;
 }
+.local-places-heading p { max-width: 37ch; margin-top: .75rem; }
+.beaches-section, .aigio-section { padding: clamp(2rem, 4vw, 4rem) var(--places-gutter); }
+.beaches-section { max-width: 88rem; margin-inline: auto; }
+.beaches-intro { display: grid; align-items: baseline; gap: .75rem 3rem; padding-top: 1.3rem; border-top: 1px solid var(--places-rule); }
+.beaches-intro p { font-size: 1rem; max-width: 55ch; }
+.beaches-list, .aigio-areas { display: grid; gap: 2rem clamp(1.5rem, 3vw, 3rem); margin-top: 1.5rem; }
+.aigio-section { background: var(--ivory); color: var(--twilight); }
+.aigio-section > * { max-width: 79rem; margin-inline: auto; }
+.local-places-page .aigio-section h2 { margin-inline: auto; font-style: italic; }
+.aigio-areas img { width: 100%; height: auto; }
+.aigio-areas p { max-width: 50ch; }
+.aigio-section h3 a span { color: inherit; }
 
-.aigio-ideal {
-  margin: 0;
-  padding-inline-start: 1rem;
-  border-inline-start: 2px solid var(--color-olive);
+@media (max-width: 22.5rem) {
+  .layout:has(.local-places-page) .navbar__toggle { min-width: 44px; justify-content: center; gap: 0; font-size: 0; }
 }
-
-.aigio-ideal dt { color: var(--color-blue-dark); font-weight: 700; }
-.aigio-ideal dd { margin: 0.25rem 0 0; }
-
-@media (min-width: 52rem) {
-  .aigio-photos,
-  .aigio-areas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 44rem) {
+  .local-places-header { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); align-items: center; }
+  .local-places-header img { grid-area: 1 / 2; mask-image: linear-gradient(to right, transparent, black 20%); }
+  .local-places-heading { grid-area: 1 / 1; padding: 5rem 0 2rem var(--places-gutter); }
+  .beaches-intro { grid-template-columns: 1fr 1fr; }
+  .beaches-list, .aigio-areas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 64rem) {
+  .beaches-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }

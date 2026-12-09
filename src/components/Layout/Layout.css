@@ -84,6 +84,13 @@
   gap: .45rem;
 }
 @media (max-width: 56.249rem) {
+  .layout:has(.home-page) .navbar__toggle {
+    min-width: 44px;
+    justify-content: center;
+    gap: 0;
+    font-size: 0;
+  }
+
   .cinematic-masthead .navbar__list--open {
     position: absolute;
     right: .5rem;

@@ -12,7 +12,8 @@ export default function Layout() {
   const isVenue = Boolean(useMatch('/venue'))
   const isProgram = Boolean(useMatch('/program'))
   const isTravel = Boolean(useMatch('/travel'))
-  const cinematic = isHome || isVenue || isProgram || isTravel
+  const isLocalPlaces = Boolean(useMatch('/local-places'))
+  const cinematic = isHome || isVenue || isProgram || isTravel || isLocalPlaces
   const navigation = (
     <>
       <Header currentLanguage={currentLanguage} setCurrentLanguage={setCurrentLanguage} compactBrand={cinematic} />
