@@ -1,7 +1,7 @@
 import { useRef } from "react";
 import { Link, useOutletContext } from "react-router-dom";
 import couplePhoto from "../../assets/images/portada/portada.jpeg";
-import coastPhoto from "../../assets/images/places/Egio/Egio_2.jpeg";
+import coastPhoto from "../../assets/images/portada/Footer.jpg";
 import { translations } from "../../i18n/translations.js";
 import "./Home.css";
 
