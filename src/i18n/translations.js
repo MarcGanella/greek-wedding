@@ -1,5 +1,31 @@
 export const translations = {
   ca: {
+    rsvp: {
+      "title": "Confirma la teva assistència",
+      "intro": "Ens farà molta il·lusió compartir aquest dia amb tu.",
+      "required": "Els camps marcats amb * són obligatoris.",
+      "full_name": "Nom i cognoms",
+      "attendance": "Ens acompanyaràs?",
+      "yes": "Sí, hi assistiré.",
+      "no": "No, no podré assistir-hi.",
+      "guest_count": "Nombre total d’assistents",
+      "countHelp": "Inclou-te en el total (d’1 a 10 persones).",
+      "companion_names": "Noms dels acompanyants",
+      "companionHelp": "Escriu els noms dels altres assistents, sense repetir el teu.",
+      "comments": "Comentaris (opcional)",
+      "commentsHelp": "Pots afegir informació pràctica que vulguis compartir amb nosaltres.",
+      "submit": "Envia la confirmació",
+      "submitting": "Enviant…",
+      "successYes": "Moltes gràcies! Hem rebut la teva confirmació. Ens veiem a Grècia!",
+      "successNo": "Moltes gràcies per avisar-nos. Hem rebut la teva resposta. Et tindrem ben present!",
+      "back": "Torna a l’inici",
+      "error": "No hem pogut enviar la resposta. Les teves dades continuen al formulari. Revisa-les i torna-ho a provar més endavant.",
+      "validation": "Revisa els camps indicats abans d’enviar.",
+      "requiredError": "Completa aquest camp.",
+      "attendanceError": "Selecciona una de les dues opcions.",
+      "countError": "Indica un nombre enter entre 1 i 10.",
+      "privacy": "Recollim aquesta informació per organitzar el casament. Formspree processa i emmagatzema les respostes, destinades a l’organització del casament. Pots demanar-nos que corregim o eliminem la teva informació."
+    },
     home: {
       hero: {
         announcement: "Ens casem",
@@ -450,6 +476,32 @@ export const translations = {
     languageSelector: "Idioma",
   },
   es: {
+    rsvp: {
+      "title": "Confirma tu asistencia",
+      "intro": "Nos hará mucha ilusión compartir este día contigo.",
+      "required": "Los campos marcados con * son obligatorios.",
+      "full_name": "Nombre y apellidos",
+      "attendance": "¿Nos acompañarás?",
+      "yes": "Sí, asistiré.",
+      "no": "No, no podré asistir.",
+      "guest_count": "Número total de asistentes",
+      "countHelp": "Inclúyete en el total (de 1 a 10 personas).",
+      "companion_names": "Nombres de los acompañantes",
+      "companionHelp": "Escribe los nombres de los demás asistentes, sin repetir el tuyo.",
+      "comments": "Comentarios (opcional)",
+      "commentsHelp": "Puedes añadir información práctica que quieras compartir con nosotros.",
+      "submit": "Enviar confirmación",
+      "submitting": "Enviando…",
+      "successYes": "¡Muchas gracias! Hemos recibido tu confirmación. ¡Nos vemos en Grecia!",
+      "successNo": "Muchas gracias por avisarnos. Hemos recibido tu respuesta. ¡Te tendremos muy presente!",
+      "back": "Volver al inicio",
+      "error": "No hemos podido enviar la respuesta. Tus datos siguen en el formulario. Revísalos y vuelve a intentarlo más adelante.",
+      "validation": "Revisa los campos indicados antes de enviar.",
+      "requiredError": "Completa este campo.",
+      "attendanceError": "Selecciona una de las dos opciones.",
+      "countError": "Indica un número entero entre 1 y 10.",
+      "privacy": "Recogemos esta información para organizar la boda. Formspree procesa y almacena las respuestas, destinadas a la organización de la boda. Puedes pedirnos que corrijamos o eliminemos tu información."
+    },
     home: {
       hero: {
         announcement: "Nos casamos",
@@ -903,6 +955,32 @@ export const translations = {
     languageSelector: "Idioma",
   },
   el: {
+    rsvp: {
+      "title": "Επιβεβαιώστε την παρουσία σας",
+      "intro": "Θα χαρούμε πολύ να μοιραστούμε αυτή τη μέρα μαζί σου.",
+      "required": "Τα πεδία με * είναι υποχρεωτικά.",
+      "full_name": "Ονοματεπώνυμο",
+      "attendance": "Θα είσαι μαζί μας;",
+      "yes": "Ναι, θα παρευρεθώ.",
+      "no": "Όχι, δεν θα μπορέσω να παρευρεθώ.",
+      "guest_count": "Συνολικός αριθμός ατόμων",
+      "countHelp": "Συμπεριέλαβε και τον εαυτό σου (από 1 έως 10 άτομα).",
+      "companion_names": "Ονόματα συνοδών",
+      "companionHelp": "Γράψε τα ονόματα των υπόλοιπων ατόμων, χωρίς να επαναλάβεις το δικό σου.",
+      "comments": "Σχόλια (προαιρετικά)",
+      "commentsHelp": "Μπορείς να προσθέσεις πρακτικές πληροφορίες που θέλεις να μοιραστείς μαζί μας.",
+      "submit": "Αποστολή επιβεβαίωσης",
+      "submitting": "Αποστολή…",
+      "successYes": "Ευχαριστούμε πολύ! Λάβαμε την επιβεβαίωσή σου. Τα λέμε στην Ελλάδα!",
+      "successNo": "Ευχαριστούμε πολύ που μας ενημέρωσες. Λάβαμε την απάντησή σου και θα σε έχουμε στη σκέψη μας!",
+      "back": "Επιστροφή στην αρχική",
+      "error": "Δεν μπορέσαμε να στείλουμε την απάντηση. Τα στοιχεία σου παραμένουν στη φόρμα. Έλεγξέ τα και δοκίμασε ξανά αργότερα.",
+      "validation": "Έλεγξε τα σημειωμένα πεδία πριν από την αποστολή.",
+      "requiredError": "Συμπλήρωσε αυτό το πεδίο.",
+      "attendanceError": "Επίλεξε μία από τις δύο απαντήσεις.",
+      "countError": "Συμπλήρωσε έναν ακέραιο αριθμό από 1 έως 10.",
+      "privacy": "Συλλέγουμε αυτές τις πληροφορίες για την οργάνωση του γάμου. Η Formspree επεξεργάζεται και αποθηκεύει τις απαντήσεις, που προορίζονται για την οργάνωση του γάμου. Μπορείς να μας ζητήσεις να διορθώσουμε ή να διαγράψουμε τις πληροφορίες σου."
+    },
     home: {
       hero: {
         announcement: "Παντρευόμαστε",

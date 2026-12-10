@@ -57,6 +57,8 @@
 .home-hero time { margin-top: .75rem; }
 .home-rsvp {
   display: block;
+  width: fit-content;
+  text-decoration: none;
   max-width: 100%;
   min-height: 44px;
   margin: 1.25rem auto 0;

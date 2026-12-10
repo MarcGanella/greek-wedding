@@ -35,9 +35,9 @@ export default function Home() {
           <h1 id="home-title">{hero.names}</h1>
           {weddingDate}
           <em>{invitation.venueLocation}</em>
-          <button type="button" className="home-rsvp" disabled>
+          <Link to="/rsvp" className="home-rsvp">
             {invitation.rsvpButton}
-          </button>
+          </Link>
           {/* <button
             type="button"
             className="home-scroll"

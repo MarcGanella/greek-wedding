@@ -1,0 +1,29 @@
+.rsvp-page { max-width: 42rem; margin-inline: auto; padding: clamp(6rem, 10vw, 8rem) 1.25rem 3rem; line-height: 1.45; }
+.rsvp-page h1 { margin: 0; font-size: clamp(2.2rem, 5vw, 3.5rem); font-weight: 400; font-style: italic; line-height: 1.12; text-wrap: balance; }
+.rsvp-header { text-align: center; margin-bottom: 2rem; }
+.rsvp-header p { font-size: 1.2rem; margin: 1rem 0 0; }
+.rsvp-page fieldset { min-width: 0; padding: 0; margin: 0; border: 0; }
+.rsvp-fields { display: grid; gap: 1.5rem; }
+.rsvp-field { display: grid; gap: .4rem; }
+.rsvp-page label, .rsvp-page legend { font-size: 1.2rem; }
+.rsvp-page input:not([type='radio']), .rsvp-page textarea { width: 100%; min-width: 0; min-height: 44px; padding: .6rem .75rem; border: 1px solid rgb(229 191 134 / 65%); border-radius: 0; background: rgb(250 240 226 / 5%); color: var(--ivory); font: inherit; font-size: 1.125rem; }
+.rsvp-page textarea { resize: vertical; }
+.rsvp-page input[type='number'] { max-width: 7rem; }
+.rsvp-attendance label { display: flex; align-items: center; gap: .75rem; min-height: 44px; padding-block: .3rem; cursor: pointer; }
+.rsvp-attendance input { accent-color: var(--gold); width: 1.2rem; height: 1.2rem; flex-shrink: 0; }
+.rsvp-page .rsvp-note { font-size: .95rem; margin: 0 0 .4rem; }
+.rsvp-page form > .rsvp-note { margin-bottom: 1.25rem; }
+.rsvp-privacy { border-top: 1px solid rgb(229 191 134 / 40%); margin: 1.75rem 0 1rem; padding-top: 1rem; font-size: .95rem; }
+.rsvp-page button, .rsvp-success a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .65rem 1.25rem; border: 1px solid var(--gold); background: transparent; color: var(--gold); font: inherit; font-size: 1.125rem; cursor: pointer; text-decoration: none; }
+.rsvp-page button:disabled { opacity: .65; cursor: wait; }
+.rsvp-page :is(input,textarea,button,a):focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.rsvp-error, .rsvp-status { color: var(--gold); }
+.rsvp-error { margin: 0; }
+.rsvp-page [aria-invalid='true'] { border-color: var(--ivory); }
+.rsvp-honeypot { display: none; }
+.rsvp-success { text-align: center; padding-block: 2rem; }
+.rsvp-success h1 { font-size: clamp(2rem, 4vw, 3rem); }
+.rsvp-success a { margin-top: 2rem; gap: 1rem; }
+@media (max-width: 56.249rem) {
+  .layout:has(.rsvp-page) .navbar__toggle { min-width: 44px; justify-content: center; gap: 0; font-size: 0; }
+}
