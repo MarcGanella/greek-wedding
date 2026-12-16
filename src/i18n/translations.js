@@ -124,37 +124,37 @@ export const translations = {
           name: "Temeni",
           imageAlt: "Platja de Temeni",
           description:
-            "És a prop de casa de la família i ens agrada per banyar-nos amb els nens. Hi ha ombra sota els arbres i l’aigua és clara per fer-hi snorkel.",
+            "Una platja tranquil·la i familiar, amb ombra natural i aigües cristal·lines ideals per fer snorkel.",
         },
         valimitika: {
           name: "Valimitika",
           imageAlt: "Platja de Valimitika",
           description:
-            "Aquí ens quedaríem tot el dia: hi ha aigua clara per fer snorkel, ombra i llocs on dinar. És fàcil aparcar-hi.",
+            "Ideal per passar tot el dia entre banys, ombra i un bon dinar vora el mar.",
         },
         digeliotika: {
           name: "Digeliotika",
           imageAlt: "Platja de Digeliotika",
           description:
-            "Una platja ampla amb lloc per aparcar i restaurants a prop. Té menys ombra que Temeni i Valimitika.",
+            "Una platja àmplia amb restaurants a prop i facilitat per aparcar.",
         },
         aliki: {
           name: "Alikes",
           imageAlt: "Platja de Alikes",
           description:
-            "A Aliki ens agrada quedar amb els amics per la música i els bars vora el mar. Hi ha poca ombra natural, però molts locals tenen para-sols.",
+            "Perfecta per gaudir del mar, la música i una copa amb els amics.",
         },
         akoli: {
           name: "Akolis",
           imageAlt: "Platja de Akolis",
           description:
-            "A Akoli hi venim a veure la posta de sol. Després passegem vora el mar i ens quedem a sopar o a menjar una crep.",
+            "Un dels nostres llocs preferits per veure la posta de sol i sopar vora el mar.",
         },
         selianitika: {
           name: "Selianitika",
           imageAlt: "Platja de Selianitika",
           description:
-            "Hi ha ambient per sortir a sopar o prendre una copa. Al passeig hi passen força cotxes i pot costar trobar aparcament.",
+            "Un poble costaner amb molt d’ambient, ideal per sopar o prendre una copa al vespre.",
         },
       },
       aigio: {
@@ -166,12 +166,12 @@ export const translations = {
         upperTown: {
           title: "El centre i la part alta",
           description:
-            "Passegeu per la plaça i el parc de la part alta. Des d’alguns punts veureu les teulades d’Egio i la costa.",
+            "Passegeu pel centre i gaudiu de les vistes panoràmiques sobre la ciutat i el mar.",
         },
         seafront: {
           title: "El passeig marítim",
           description:
-            "Baixeu del centre fins al mar i trieu una taula al passeig per dinar o prendre alguna cosa vora l’aigua.",
+            "Un lloc ideal per passejar, sopar o prendre una copa vora el mar.",
         },
       },
     },
@@ -606,37 +606,37 @@ export const translations = {
           name: "Temeni",
           imageAlt: "Playa de Temeni",
           description:
-            "Está cerca de donde vive nuestra familia y nos gusta para bañarnos con los niños. Hay sombra bajo los árboles y el agua es clara para hacer esnórquel.",
+            "Una playa tranquila y familiar, con sombra natural y aguas cristalinas ideales para hacer snorkel.",
         },
         valimitika: {
           name: "Valimitika",
           imageAlt: "Playa de Valimitika",
           description:
-            "Aquí nos quedaríamos todo el día: hay agua clara para hacer esnórquel, sombra y sitios donde comer. Es fácil aparcar.",
+            "Ideal para pasar todo el día entre baños, sombra y una buena comida junto al mar.",
         },
         digeliotika: {
           name: "Digeliotika",
           imageAlt: "Playa de Digeliotika",
           description:
-            "Una playa amplia con espacio para aparcar y restaurantes cerca. Tiene menos sombra que Temeni y Valimitika.",
+            "Una playa amplia con restaurantes cerca y facilidad para aparcar.",
         },
         aliki: {
           name: "Alikes",
           imageAlt: "Playa de Alikes",
           description:
-            "En Aliki nos gusta quedar con amigos por la música y los bares junto al mar. Hay poca sombra natural, pero muchos locales tienen sombrillas.",
+            "Perfecta para disfrutar del mar, la música y una copa con los amigos.",
         },
         akoli: {
           name: "Akolis",
           imageAlt: "Playa de Akolis",
           description:
-            "A Akoli venimos a ver la puesta de sol. Después paseamos junto al mar y nos quedamos a cenar o a tomar una crepe.",
+            "Uno de nuestros lugares favoritos para ver la puesta de sol y cenar junto al mar.",
         },
         selianitika: {
           name: "Selianitika",
           imageAlt: "Playa de Selianitika",
           description:
-            "Hay ambiente para salir a cenar o tomar una copa. Por el paseo pasan bastantes coches y puede costar encontrar aparcamiento.",
+            "Un pueblo costero con mucho ambiente, ideal para cenar o tomar una copa al anochecer.",
         },
       },
       aigio: {
@@ -648,12 +648,12 @@ export const translations = {
         upperTown: {
           title: "El centro y la parte alta",
           description:
-            "Pasead por la plaza y el parque de la parte alta. Desde algunos puntos veréis los tejados de Egio y la costa.",
+            "Pasead por el centro y disfrutad de las vistas panorámicas de la ciudad y el mar.",
         },
         seafront: {
           title: "El paseo marítimo",
           description:
-            "Bajad del centro hasta el mar y elegid una mesa en el paseo para comer o tomar algo junto al agua.",
+            "Un lugar ideal para pasear, cenar o tomar una copa junto al mar.",
         },
       },
     },
@@ -1090,40 +1090,40 @@ export const translations = {
         waterShoesNote:
           "Πάρτε παπούτσια θαλάσσης για να περπατάτε άνετα στα βότσαλα και να προστατεύετε τα πόδια σας όπου υπάρχουν αχινοί.",
         temeni: {
-          name: "Temeni",
+          name: "Τέμενη",
           imageAlt: "Παραλία Temeni",
           description:
-            "Είναι κοντά στο σπίτι της οικογένειάς μας και μας αρέσει για μπάνιο με τα παιδιά. Τα δέντρα έχουν σκιά και τα καθαρά νερά προσφέρονται για κολύμπι με μάσκα.",
+            "Ήσυχη παραλία, ιδανική για οικογένειες, με φυσική σκιά και κρυστάλλινα νερά για βουτιές με μάσκα.",
         },
         valimitika: {
-          name: "Valimitika",
+          name: "Βαλιμίτικα",
           imageAlt: "Παραλία Valimitika",
           description:
-            "Εδώ μένουμε ευχάριστα όλη μέρα: έχει καθαρά νερά για μάσκα, σκιά και επιλογές για φαγητό. Το παρκάρισμα είναι εύκολο.",
+            "Ιδανική επιλογή για να περάσετε όλη τη μέρα με βουτιές, χαλάρωση στη σκιά και φαγητό δίπλα στη θάλασσα.",
         },
         digeliotika: {
-          name: "Digeliotika",
+          name: "Διγελιώτικα",
           imageAlt: "Παραλία Digeliotika",
           description:
-            "Ευρύχωρη παραλία με άνετο πάρκινγκ και μαγαζιά για φαγητό κοντά. Έχει λιγότερη σκιά από την Τέμενη και τα Βαλιμίτικα.",
+            "Μεγάλη παραλία με ταβέρνες σε κοντινή απόσταση και εύκολο πάρκινγκ.",
         },
         aliki: {
-          name: "Alikes",
+          name: "Αλυκή",
           imageAlt: "Παραλία Alikes",
           description:
-            "Στην Αλυκή μάς αρέσει να βρισκόμαστε με φίλους για τη μουσική και τα παραθαλάσσια μπαρ. Η φυσική σκιά είναι λίγη, αλλά πολλά μαγαζιά έχουν ομπρέλες.",
+            "Ιδανική για μπάνιο, μουσική και ποτό με φίλους δίπλα στη θάλασσα.",
         },
         akoli: {
-          name: "Akolis",
+          name: "Άκολη",
           imageAlt: "Παραλία Akolis",
           description:
-            "Στην Άκολη ερχόμαστε για το ηλιοβασίλεμα. Μετά κάνουμε βόλτα δίπλα στο κύμα και μένουμε για φαγητό ή για μια κρέπα.",
+            "Ένα από τα αγαπημένα μας μέρη για να απολαύσετε το ηλιοβασίλεμα και να φάτε δίπλα στη θάλασσα.",
         },
         selianitika: {
-          name: "Selianitika",
+          name: "Σελιανίτικα",
           imageAlt: "Παραλία Selianitika",
           description:
-            "Ζωντανή επιλογή για βραδινό φαγητό ή ποτό. Στον παραλιακό δρόμο περνούν αρκετά αυτοκίνητα και το πάρκινγκ είναι περιορισμένο.",
+            "Παραθαλάσσιο χωριό με ζωντανή ατμόσφαιρα, ιδανικό για βραδινό φαγητό ή ποτό.",
         },
       },
       aigio: {
@@ -1135,12 +1135,12 @@ export const translations = {
         upperTown: {
           title: "Το κέντρο και η πάνω πόλη",
           description:
-            "Κάντε μια βόλτα στην πλατεία και στο πάρκο της πάνω πόλης. Από ορισμένα σημεία βλέπετε τις στέγες του Αιγίου και την ακτή.",
+            "Κάντε μια βόλτα στο κέντρο και απολαύστε την πανοραμική θέα της πόλης και της θάλασσας.",
         },
         seafront: {
           title: "Η παραλιακή βόλτα",
           description:
-            "Κατεβείτε από το κέντρο στη θάλασσα και καθίστε σε ένα από τα μαγαζιά της παραλιακής για φαγητό ή ποτό δίπλα στο νερό.",
+            "Ιδανικό μέρος για βόλτα, φαγητό ή ποτό δίπλα στη θάλασσα.",
         },
       },
     },
